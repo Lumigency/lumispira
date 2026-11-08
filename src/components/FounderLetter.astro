@@ -1,0 +1,70 @@
+---
+// Lettre « manuscrite » de la fondatrice (page Qui sommes-nous).
+// Pour modifier la lettre : changer les paragraphes de LETTER ci-dessous, un paragraphe par ligne.
+import '@fontsource/caveat/500.css';
+import '@fontsource/caveat/600.css';
+import { AUTHORS } from '../config/site';
+
+const LETTER: string[] = [
+  "Chère lectrice, cher lecteur,",
+  "[Ta lettre arrive ici. Dicte-moi tes idées en vrac : pourquoi tu as créé Lumispira, ce qui t'agace dans le bien-être en ligne, ce que tu promets à tes lectrices et lecteurs. Je les mets en forme dans ta voix.]",
+];
+const SIGN = 'Tiph';
+const tiph = AUTHORS.tiphaine as typeof AUTHORS.tiphaine & { photo?: string };
+---
+<section class="letter-wrap" aria-labelledby="letter-title">
+  <h2 id="letter-title" class="sr-only">Le mot de la fondatrice</h2>
+  <article class="letter">
+    {tiph.photo && (
+      <figure class="letter-polaroid">
+        <span class="letter-tape" aria-hidden="true"></span>
+        <img src={tiph.photo} width="400" height="400" alt="Portrait de Tiphaine, fondatrice de Lumispira" loading="lazy" decoding="async" />
+        <figcaption>Tiph</figcaption>
+      </figure>
+    )}
+    <div class="letter-body">
+      {LETTER.map((p) => <p>{p}</p>)}
+      <p class="letter-sign">{SIGN}</p>
+      <p class="letter-role">Fondatrice de Lumispira</p>
+    </div>
+  </article>
+</section>
+
+<style>
+  .letter-wrap { margin: 0 0 3rem; }
+  .letter {
+    position: relative;
+    background:
+      repeating-linear-gradient(to bottom, transparent 0 2.15rem, rgba(90, 58, 92, .13) 2.15rem calc(2.15rem + 1px)),
+      #fffdf8;
+    background-position: 0 1.55rem;
+    border-radius: 6px;
+    box-shadow: 0 1px 0 rgba(59, 42, 53, .06), 0 18px 40px -18px rgba(59, 42, 53, .35);
+    padding: 2.4rem 2.2rem 2.2rem 3.2rem;
+    transform: rotate(-.6deg);
+    max-width: 760px;
+  }
+  .letter::before { /* marge rouge du papier */
+    content: ''; position: absolute; top: 0; bottom: 0; left: 2.1rem; width: 1px; background: rgba(214, 120, 110, .45);
+  }
+  .letter-body p {
+    font-family: 'Caveat', cursive; font-weight: 500; font-size: 1.62rem; line-height: 2.15rem;
+    color: #2f3a63; margin: 0 0 2.15rem;
+  }
+  .letter-body p:first-child { margin-bottom: 0; }
+  .letter-sign { font-weight: 600 !important; font-size: 2.3rem !important; margin: 0 !important; transform: rotate(-3deg); display: inline-block; }
+  .letter-role { font-family: var(--f-text) !important; font-size: var(--t-xs) !important; line-height: 1.4 !important; color: var(--ink-soft) !important; margin: .2rem 0 0 !important; }
+  .letter-polaroid {
+    float: right; width: 150px; margin: -1rem -0.6rem 1rem 1.5rem; padding: .6rem .6rem 0; background: #fff;
+    box-shadow: 0 10px 24px -12px rgba(59, 42, 53, .45); transform: rotate(3.5deg); position: relative;
+  }
+  .letter-polaroid img { width: 100%; height: auto; display: block; }
+  .letter-polaroid figcaption { font-family: 'Caveat', cursive; font-size: 1.3rem; text-align: center; color: #2f3a63; padding: .2rem 0 .3rem; }
+  .letter-tape { position: absolute; top: -12px; left: 50%; width: 70px; height: 22px; transform: translateX(-50%) rotate(-4deg); background: rgba(230, 192, 67, .55); }
+  @media (max-width: 600px) {
+    .letter { padding: 1.8rem 1.2rem 1.6rem 2.2rem; transform: none; }
+    .letter::before { left: 1.3rem; }
+    .letter-polaroid { width: 110px; margin: -.6rem -.2rem .8rem 1rem; }
+    .letter-body p { font-size: 1.4rem; }
+  }
+</style>

@@ -12,7 +12,8 @@ export const SITE = {
   tagline: 'Le bien-être, passé au tamis.',
   description:
     "Recettes de grand-mère, maison au naturel, beauté, développement personnel : ce que dit la science, ce que dit la tradition, et notre verdict.",
-  instagram: 'https://www.instagram.com/lumispira/',
+  // Laisser vide tant que le compte n'existe pas : le lien est alors masqué partout
+  instagram: '',
   email: 'bonjour@lumispira.com',
   publisher: 'Lumispira',
 };
@@ -32,6 +33,7 @@ export const AUTHORS = {
     role: 'Fondatrice et rédactrice en chef',
     kind: 'person',
     initials: 'T',
+    photo: '/team/tiphaine.jpg',
     bio: "Entrepreneuse depuis toujours, Tiphaine a passé des années dans les coulisses des marques de cosmétiques et de compléments alimentaires. Elle sait comment on vend un produit, et c'est exactement pour ça qu'elle a créé Lumispira : pour séparer ce qui marche de ce qui se vend bien. Elle définit la ligne éditoriale et veille au respect de la méthode.",
   },
   marie: {
@@ -40,6 +42,7 @@ export const AUTHORS = {
     role: 'Journaliste',
     kind: 'person',
     initials: 'MD',
+    photo: '/team/marie.jpg',
     bio: "Journaliste depuis huit ans, Marie Dedeban s'est spécialisée dans l'interview et le reportage de terrain, notamment pour La Dépêche et L'Indépendant. Chez Lumispira, elle apporte les réflexes du métier : vérifier, recouper les sources et donner la parole aux spécialistes.",
   },
   redaction: {

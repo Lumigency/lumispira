@@ -29,7 +29,7 @@ const year = new Date().getFullYear();
       <div>
         <h2>Suivre</h2>
         <ul>
-          <li><a href={SITE.instagram} rel="me">Instagram</a></li>
+          {SITE.instagram && <li><a href={SITE.instagram} rel="me">Instagram</a></li>}
           <li><a href={`mailto:${SITE.email}`}>Nous écrire</a></li>
         </ul>
       </div>
