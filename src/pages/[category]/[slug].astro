@@ -5,6 +5,7 @@ import Evidence from '../../components/Evidence.astro';
 import Fiche from '../../components/Fiche.astro';
 import Illus from '../../components/Illus.astro';
 import Ingredients from '../../components/Ingredients.astro';
+import Avatar from '../../components/Avatar.astro';
 import { img, srcset, creditLinks } from '../../lib/unsplash';
 import { getCollection, render } from 'astro:content';
 import { AUTHORS, CATEGORIES, REVIEWERS, SITE, authorUrl, type AuthorKey } from '../../config/site';
@@ -121,7 +122,7 @@ if (d.recipe && d.recipe.kind === 'food') {
           <Illus name={d.category} class="article-head-illus" />
         </div>
         <div class="byline">
-          <span>Par <a href={authorHref}>{author.kind === 'team' ? 'la rédaction' : author.name}</a>{author.kind === 'person' && <>, {author.role.toLowerCase()}</>}</span>
+          <span class="byline-who"><Avatar who={d.author as AuthorKey} size="sm" />Par <a href={authorHref}>{author.kind === 'team' ? 'la rédaction' : author.name}</a>{author.kind === 'person' && <>, {author.role.toLowerCase()}</>}</span>
           {reviewer && <span>Relu par <b>{reviewer.name}</b>, {reviewer.title}</span>}
           <span>{d.updated ? `Mis à jour le ${fmt(d.updated)}` : `Publié le ${fmt(d.date)}`}</span>
           <span>{minutes} min de lecture</span>
@@ -171,7 +172,7 @@ if (d.recipe && d.recipe.kind === 'food') {
 
         {d.tiphNote && (
           <aside class="tiph-note" aria-labelledby="tiph-note-title">
-            <div class="avatar" aria-hidden="true">T</div>
+            <Avatar who="tiphaine" />
             <div>
               <p class="tiph-note-title" id="tiph-note-title">Le mot de Tiph</p>
               <p>{d.tiphNote}</p>
@@ -182,7 +183,7 @@ if (d.recipe && d.recipe.kind === 'food') {
 
         {note && noteAuthor && (
           <aside class="personal-note" aria-label="On a testé">
-            <div class="avatar" aria-hidden="true">{noteAuthor.initials}</div>
+            <Avatar who={note.by as AuthorKey} />
             <div>
               <p class="personal-note-title">On a testé</p>
               <p>{note.text}</p>
@@ -210,7 +211,7 @@ if (d.recipe && d.recipe.kind === 'food') {
         )}
 
         <section class="author-box" aria-label="À propos de l'auteur">
-          <div class="avatar" aria-hidden="true">{author.initials}</div>
+          <Avatar who={d.author as AuthorKey} />
           <div>
             <a href={authorHref}><b>{author.kind === 'team' ? `${author.name} ${SITE.name}` : author.name}</b></a>{author.kind === 'person' && <>, {author.role.toLowerCase()}</>}
             <p>{author.bio}</p>

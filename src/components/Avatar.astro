@@ -1,0 +1,11 @@
+---
+// Portrait d'un membre de la rédaction : sa photo si elle existe (public/team/), sinon ses initiales.
+import { AUTHORS, type AuthorKey } from '../config/site';
+interface Props { who: AuthorKey; size?: 'sm' | 'md' | 'lg' | 'xl'; class?: string }
+const { who, size = 'md', class: cls } = Astro.props;
+const a = AUTHORS[who] as (typeof AUTHORS)[AuthorKey] & { photo?: string };
+const px = { sm: 32, md: 64, lg: 72, xl: 120 }[size];
+---
+{a.photo
+  ? <img class:list={['avatar', `avatar-${size}`, 'avatar-photo', cls]} src={a.photo} width={px} height={px} alt={`Portrait de ${a.name}`} loading="lazy" decoding="async" />
+  : <div class:list={['avatar', `avatar-${size}`, cls]} aria-hidden="true">{a.initials}</div>}

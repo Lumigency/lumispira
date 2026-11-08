@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Crumbs from '../../components/Crumbs.astro';
 import Fiche from '../../components/Fiche.astro';
+import Avatar from '../../components/Avatar.astro';
 import { getCollection } from 'astro:content';
 import { AUTHORS, PERSON_KEYS, SITE, type AuthorKey } from '../../config/site';
 
@@ -30,7 +31,7 @@ const jsonLd = [{
     <div class="wrap">
       <Crumbs items={[{ name: 'La rédaction', href: '/redaction/' }, { name: a.name, href: `/auteurs/${a.slug}/` }]} />
       <div class="profile-head">
-        <div class="avatar avatar-xl" aria-hidden="true">{a.initials}</div>
+        <Avatar who={key} size="xl" />
         <div>
           <h1>{a.name}</h1>
           <p class="lede" style="margin-top:.4rem">{a.role} chez {SITE.name}</p>

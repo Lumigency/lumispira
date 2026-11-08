@@ -22,7 +22,8 @@ export const SITE = {
 // kind 'person' : une signature nominative, avec sa page /auteurs/<slug>/
 // kind 'team'   : la signature collective « La rédaction » (guides, bons plans)
 // ─────────────────────────────────────────────────────────────
-type Author = { slug: string; name: string; role: string; bio: string; kind: 'person' | 'team'; initials: string; sameAs?: string[] };
+type Author = { slug: string; name: string; role: string; bio: string; kind: 'person' | 'team'; initials: string; photo?: string; sameAs?: string[] };
+// photo : chemin d'un portrait carré dans public/team/ (ex. '/team/tiphaine.jpg'), au moins 400 × 400 px.
 
 export const AUTHORS = {
   tiphaine: {

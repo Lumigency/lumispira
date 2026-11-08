@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
+import Avatar from '../components/Avatar.astro';
 import { getCollection } from 'astro:content';
 import { AUTHORS, PERSON_KEYS, REVIEWERS, SITE } from '../config/site';
 
@@ -38,7 +39,7 @@ const jsonLd = [{
           const a = AUTHORS[k];
           return (
             <li class="team-card">
-              <div class="avatar avatar-lg" aria-hidden="true">{a.initials}</div>
+              <Avatar who={k} size="lg" />
               <h3><a href={`/auteurs/${a.slug}/`}>{a.name}</a></h3>
               <p class="team-role">{a.role}</p>
               <p>{a.bio}</p>

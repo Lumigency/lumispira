@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Fiche from '../components/Fiche.astro';
 import Gauge from '../components/Gauge.astro';
 import Illus from '../components/Illus.astro';
+import Avatar from '../components/Avatar.astro';
 import { getCollection } from 'astro:content';
 import { CATEGORIES, CATEGORY_KEYS, EVIDENCE, SITE } from '../config/site';
 
@@ -71,6 +72,21 @@ const blurbs: Record<string, string> = {
         <a href="/blog/">Tous les articles</a>
       </div>
       <ul class="fiche-list">{latest.map((a) => <Fiche article={a} />)}</ul>
+    </div>
+  </section>
+
+  <section class="section team-band" aria-labelledby="team-title">
+    <div class="wrap team-band-inner">
+      <div class="team-band-faces">
+        <Avatar who="tiphaine" size="xl" />
+        <Avatar who="marie" size="xl" />
+      </div>
+      <div>
+        <p class="eyebrow">Qui est derrière Lumispira</p>
+        <h2 id="team-title">Deux femmes, une méthode, zéro marque derrière</h2>
+        <p><a href="/auteurs/tiphaine/">Tiphaine</a> a passé des années dans les coulisses des marques de cosmétiques et de compléments : elle sait comment on vend un produit. <a href="/auteurs/marie-dedeban/">Marie</a> est journaliste depuis huit ans : elle sait vérifier une information. Ensemble, elles passent au tamis les remèdes, les astuces et les promesses du bien-être.</p>
+        <a class="btn btn-ghost" href="/redaction/">Rencontrer la rédaction</a>
+      </div>
     </div>
   </section>
 

@@ -1,4 +1,5 @@
 ---
+import Avatar from '../components/Avatar.astro';
 import Page from '../layouts/Page.astro';
 import { SITE } from '../config/site';
 ---
@@ -17,6 +18,10 @@ import { SITE } from '../config/site';
   </ul>
 
   <h2>La rédaction</h2>
+  <div class="about-faces">
+    <a href="/auteurs/tiphaine/"><Avatar who="tiphaine" size="lg" /><span><b>Tiphaine</b>Fondatrice et rédactrice en chef</span></a>
+    <a href="/auteurs/marie-dedeban/"><Avatar who="marie" size="lg" /><span><b>Marie Dedeban</b>Journaliste</span></a>
+  </div>
   <p>Lumispira est fondé et dirigé par <a href="/auteurs/tiphaine/">Tiphaine</a>, rédactrice en chef, qui connaît de l'intérieur les marques de cosmétiques et de compléments alimentaires. Elle travaille avec <a href="/auteurs/marie-dedeban/">Marie Dedeban</a>, journaliste depuis huit ans, passée par La Dépêche et L'Indépendant. Les articles santé ont vocation à être relus par un professionnel de santé, dont le nom apparaît sur chaque article relu.</p>
   <p><a href="/redaction/">Découvrir toute la rédaction</a>.</p>
 
