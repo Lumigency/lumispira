@@ -9,7 +9,7 @@ evidence:
   claim: "Le savon noir nettoie et dégraisse la plupart des surfaces"
   level: 4
 topics: ["Savon noir", "Cuisine et salle de bain"]
-tiphNote: "Si vous ne deviez garder qu'un produit sous l'évier, ce serait lui. Une cuillère dans un seau, et la maison est propre. Le piège, c'est d'en mettre trop : plus de savon ne veut pas dire plus propre, juste plus glissant."
+tiphNote: "Si vous ne deviez garder qu'un produit sous l'évier, ce serait lui. Une cuillère dans un seau, et la maison est propre. N'en mettez pas trop : un surdosage laisse des traces et rend le sol glissant."
 cover:
   id: "1478473495191-2d8dd1398896"
   alt: "Un seau en bois"
@@ -56,7 +56,7 @@ C'est un nettoyant **multi-usage** :
 
 Son grand avantage face au [vinaigre blanc](/maison-naturelle/vinaigre-blanc-usages/), c'est qu'il convient aux **pierres naturelles**, que l'acide du vinaigre abîme.
 
-D'où notre indice **Solide** : un savon nettoie et dégraisse par définition, et les usages ménagers du savon noir sont bien établis. Il n'existe en revanche pas d'étude comparative sérieuse avec les nettoyants du commerce.
+Indice retenu : **Solide**. Un savon nettoie et dégraisse par définition, et les usages ménagers du savon noir sont bien établis. Il n'existe en revanche pas d'étude comparative sérieuse avec les nettoyants du commerce.
 
 ## Les bons dosages
 
@@ -80,6 +80,6 @@ Plus de savon ne lave pas mieux : un surdosage laisse des traces et rend les sol
 
 ![Une cuisine aux murs blancs avec un parquet clair](https://images.unsplash.com/photo-1674217444141-d8ca3bc66584 "David Libeert|deefbelgium")
 
-## Notre conclusion
+## Bien le choisir
 
-Si vous ne deviez garder qu'un produit ménager naturel, ce serait celui-là. Le savon noir lave les sols, y compris les plus fragiles, dégraisse la cuisine et détache le linge. Choisissez-le simple, à base d'huiles végétales sans additifs, et respecte les dosages : une cuillère suffit pour un seau.
+Choisissez un savon noir simple, à base d'huiles végétales, sans additifs, et respectez les dosages : une cuillère suffit pour un seau.

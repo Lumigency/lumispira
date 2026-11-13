@@ -57,7 +57,7 @@ Les essais sont encore peu nombreux, mais ils vont dans le même sens :
 - un essai présenté en **2024** a montré une nette amélioration des boutons **percés** dès le lendemain, et un effet plus faible et plus lent sur les boutons **fermés** ;
 - un essai publié en **2025** a mesuré, au bout de 2 jours, des boutons plus petits et moins inflammés avec le patch que sans, et moins de marques brunes après coup.
 
-Les limites sont réelles : les études sont petites, l'une n'a été présentée qu'en congrès, une autre n'était pas en aveugle. D'où notre indice **Prometteur**.
+Les limites sont réelles : les études sont petites, l'une n'a été présentée qu'en congrès, une autre n'était pas en aveugle. Sur notre échelle, cela donne **Prometteur**.
 
 ## Sur quels boutons ça marche
 
@@ -83,6 +83,6 @@ C'est en tout cas une bien meilleure idée que [le dentifrice sur un bouton](/pe
 
 ![Portrait en gros plan d'une peau avec des taches de rousseur et des rougeurs](https://images.unsplash.com/photo-1730288951113-9cc087c14b83 "Muthia Ashifa Salsabella|muthiasalsabella511")
 
-## Notre conclusion
+## Quand l'utiliser
 
-Le patch anti-bouton n'est pas un gadget, mais un petit outil avec un usage précis : les boutons ouverts. Il aide à cicatriser, limite les marques et vous empêche d'y toucher. Pour le reste, et surtout pour une acné qui s'installe, il ne remplace pas un vrai traitement. Les offres sur les patchs que nous recommandons seront réunies sur [notre page bons plans](/bons-plans/).
+Réservez le patch aux boutons ouverts : il aide à cicatriser, limite les marques et vous empêche d'y toucher. Pour une acné qui s'installe, il ne remplace pas un vrai traitement. Les offres sur les patchs que nous recommandons seront réunies sur [notre page bons plans](/bons-plans/).

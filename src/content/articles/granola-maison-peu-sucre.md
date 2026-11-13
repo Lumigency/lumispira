@@ -96,6 +96,6 @@ Rangez le granola **complètement refroidi** dans un bocal hermétique, à l'abr
 
 ![Un bol de yaourt avec des mûres et du granola](https://images.unsplash.com/photo-1692071106919-01bc0b9b0919 "Natalie Behn|natalie_behn")
 
-## Notre conclusion
+## Le temps que ça prend
 
-Dix minutes de préparation, vingt-cinq de cuisson, et vous avez un petit-déjeuner pour la semaine, bien moins sucré que la plupart des granolas vendus en magasin. C'est exactement le genre de fait maison qui vaut la peine.
+Dix minutes de préparation et vingt-cinq de cuisson donnent un petit-déjeuner pour la semaine, bien moins sucré que la plupart des granolas vendus en magasin.

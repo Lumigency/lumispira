@@ -9,7 +9,7 @@ evidence:
   claim: "Un rinçage au vinaigre de cidre rend les cheveux plus brillants"
   level: 2
 topics: ["Cheveux", "Cosmétiques maison"]
-tiphNote: "Le rinçage au vinaigre de cidre, c'est un joli geste de soin, pas un miracle en bouteille. Diluez bien, rincez à l'eau claire, et observez vos cheveux : ce sont eux qui auront le dernier mot."
+tiphNote: "Le rinçage au vinaigre de cidre est un joli geste de soin, à condition de rester modeste dans ses attentes. Diluez bien, rincez à l'eau claire, et observez vos cheveux : ce sont eux qui auront le dernier mot."
 cover:
   id: "1556037843-347ddff9f4b0"
   alt: "Un plateau de pommes à côté d'une bouteille brune"
@@ -53,7 +53,7 @@ Le raisonnement du rinçage au vinaigre est là : un rinçage acide, après un s
 
 ## Ce qui manque : la preuve directe
 
-C'est plausible. Mais **aucune étude clinique** n'a comparé des cheveux rincés au vinaigre de cidre à des cheveux non rincés. Les bénéfices annoncés reposent sur ce mécanisme, sur l'usage traditionnel et sur des témoignages. D'où notre indice **Fragile**.
+C'est plausible. Mais **aucune étude clinique** n'a comparé des cheveux rincés au vinaigre de cidre à des cheveux non rincés. Les bénéfices annoncés reposent sur ce mécanisme, sur l'usage traditionnel et sur des témoignages. Nous le classons donc en **Fragile**.
 
 Les autres promesses, contre les pellicules, la chute ou pour la pousse, ne reposent sur aucune donnée.
 
@@ -77,6 +77,6 @@ Si votre objectif est d'avoir des cheveux moins frisottants et plus brillants, c
 
 ![Une femme aux longs cheveux bruns vue de dos](https://images.unsplash.com/photo-1596911647169-7085321c81b8 "Thalia Ruiz|thalia_s_ruiz")
 
-## Notre conclusion
+## Le bon usage
 
-Le rinçage au vinaigre de cidre repose sur une idée sensée, mais pas encore démontrée. Bien dilué, une fois par semaine, il est peu risqué et peut rendre les cheveux plus doux et brillants. Pur, il est à proscrire. Et pour les pellicules ou la pousse, il ne fera pas de miracle.
+Bien dilué, une fois par semaine, le rinçage au vinaigre de cidre est peu risqué et peut rendre les cheveux plus doux et brillants. Pur, il est à proscrire. Sur les pellicules ou la pousse, il n'a pas d'effet démontré.

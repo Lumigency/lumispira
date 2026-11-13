@@ -98,6 +98,6 @@ Le magnésium en complément est généralement bien toléré. Les personnes att
 
 ![Un tas de feuilles d'épinards frais](https://images.unsplash.com/photo-1557648493-6e5f8afda63d "Monika Grabkowska|moniqa")
 
-## Notre conclusion
+## Le bon ordre
 
-Le meilleur magnésium est d'abord celui de votre assiette. Si vous choisissez un complément, prenez une forme organique, le bisglycinate en premier choix, le citrate si vous avez tendance à la constipation, et visez 150 à 250 mg de magnésium élément par jour. Le magnésium marin, malgré son image, n'est pas le plus efficace.
+Commencez par votre assiette. Si vous choisissez un complément, prenez une forme organique : le bisglycinate en premier choix, le citrate si vous avez tendance à la constipation, autour de 150 à 250 mg de magnésium élément par jour. Le magnésium marin, malgré son image, n'est pas le plus efficace.

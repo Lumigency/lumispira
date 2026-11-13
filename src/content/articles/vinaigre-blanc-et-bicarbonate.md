@@ -49,7 +49,7 @@ Le vinaigre blanc contient de l'acide acétique. Le bicarbonate de soude est une
 
 Comme l'explique la Bibliothèque municipale de Lyon dans son service de réponses documentées, le résultat est **essentiellement de l'eau légèrement salée**, sans pouvoir nettoyant notable. Le vinaigre a perdu son acidité, donc son action contre le calcaire. Le bicarbonate s'est dissous, donc il n'a plus d'effet abrasif.
 
-D'où notre indice **Non démontré** : non seulement rien ne montre que le mélange nettoie mieux, mais la chimie montre qu'il annule les qualités de chacun.
+Sur notre échelle, cela donne **Non démontré** : non seulement rien ne montre que le mélange nettoie mieux, mais la chimie montre qu'il annule les qualités de chacun.
 
 ![Des bouteilles en verre brun posées sur une table](https://images.unsplash.com/photo-1671493234071-93f7b9a1f937 "Denise Chan|elchan")
 
@@ -78,6 +78,6 @@ Le duo vinaigre et bicarbonate est inutile, mais sans danger. Ce n'est pas le ca
 
 ![Un évier de cuisine avec des ustensiles](https://images.unsplash.com/photo-1709891733205-094e35e1fd23 "Marc Pell|blinky264")
 
-## Notre conclusion
+## Dans le placard
 
-Le mélange vinaigre et bicarbonate est surtout un joli spectacle. Gardez ces deux produits dans vos placards, mais utilisez-les séparément : le vinaigre contre le calcaire, le bicarbonate pour récurer. Ils sont bien plus efficaces chacun de leur côté.
+Gardez les deux produits, mais utilisez-les séparément : le vinaigre contre le calcaire, le bicarbonate pour récurer, avec un rinçage entre les deux.

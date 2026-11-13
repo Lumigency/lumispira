@@ -65,7 +65,7 @@ C'est encourageant. Mais il faut regarder de près pourquoi on s'arrête à « p
 - **Beaucoup sont financés par les fabricants** des extraits testés, et chaque essai utilise un extrait différent, dosé différemment.
 - Les auteurs de la méta-analyse eux-mêmes estiment que la **sécurité à long terme reste à établir**.
 
-D'où notre indice de preuve : **Prometteur**. Il y a quelque chose, ce n'est pas encore solide.
+Sur notre échelle, cela donne **Prometteur**. Il y a quelque chose, ce n'est pas encore solide.
 
 ## Ce que dit l'Anses
 
@@ -96,6 +96,6 @@ Pour le stress du quotidien, plusieurs approches ont des preuves plus solides et
 
 ![Des bocaux de tisanes et de plantes séchées dans une boutique](https://images.unsplash.com/photo-1757802412806-433e4e60eec7 "Zoshua Colah|zoshuacolah")
 
-## Notre conclusion
+## Si vous voulez essayer
 
-L'ashwagandha n'est ni une arnaque ni une plante miracle. Les essais sur le stress sont réellement encourageants, mais trop petits et trop courts pour parler de preuve solide, et l'Anses a identifié des publics pour qui le risque n'en vaut pas la peine. Si vous n'en faites pas partie, un essai limité dans le temps est envisageable, de préférence après en avoir parlé à votre médecin ou votre pharmacien.
+Les essais sur le stress sont encourageants, mais trop petits et trop courts pour parler de preuve solide, et l'Anses a identifié des publics pour qui le risque n'en vaut pas la peine. Si vous n'en faites pas partie, un essai limité dans le temps est envisageable, de préférence après en avoir parlé à votre médecin ou votre pharmacien.

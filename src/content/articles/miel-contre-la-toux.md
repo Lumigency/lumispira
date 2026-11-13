@@ -76,7 +76,7 @@ En 2018, la **collaboration Cochrane**, une référence internationale pour l'é
 
 En 2020, une méta-analyse publiée dans *BMJ Evidence-Based Medicine* a regroupé **14 essais** sur les infections respiratoires hautes, comme le rhume. Le miel améliorait la fréquence et la sévérité de la toux par rapport aux soins habituels, qui incluaient des sirops et des antihistaminiques. Les auteurs soulignent qu'il manque encore des essais contre placebo de haute qualité.
 
-D'où notre indice **Solide** : plusieurs essais concordants et deux synthèses sérieuses, même si les études sont souvent petites.
+Nous le classons donc en **Solide** : plusieurs essais concordants et deux synthèses sérieuses, même si les études sont souvent petites.
 
 ## Pourquoi ça marche
 
@@ -97,6 +97,6 @@ La version la plus réconfortante : un lait tiède avec une cuillère de miel, �
 
 ![Du miel dans un verre posé sur une table](https://images.unsplash.com/photo-1555211652-5c6222f971bc "Heather Barnes|heatherbarnes")
 
-## Notre conclusion
+## Pour qui, et à partir de quel âge
 
-Le miel contre la toux est un remède de grand-mère qui a passé l'épreuve de la science : simple, peu coûteux, et au moins aussi efficace que beaucoup de sirops pour la toux d'un rhume. Une seule règle absolue : pas avant 1 an.
+Contre la toux d'un rhume, le miel est au moins aussi efficace que beaucoup de sirops, pour un coût minime. Il ne doit jamais être donné à un enfant de moins d'un an.

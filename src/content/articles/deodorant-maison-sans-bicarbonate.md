@@ -9,7 +9,7 @@ evidence:
   claim: "Le bicarbonate de soude peut irriter les aisselles"
   level: 3
 topics: ["Cosmétiques maison", "Peau sensible"]
-tiphNote: "Si votre déodorant maison vous a laissé des aisselles rouges, ce n'est pas vous le problème, c'est souvent le bicarbonate. Cette version est plus douce, mais faites toujours un petit test avant de l'adopter."
+tiphNote: "Si votre déodorant maison vous a laissé des aisselles rouges, le coupable est souvent le bicarbonate. Cette version est plus douce, mais faites toujours un petit test avant de l'adopter."
 cover:
   id: "1598779795578-2afceafed88e"
   alt: "Deux flacons de soin à côté d'une fleur blanche, sur une table en bois"
@@ -59,7 +59,7 @@ Le déodorant maison au bicarbonate a fait le tour des blogs zéro déchet. Beau
 
 Le bicarbonate de soude est efficace contre les odeurs, car il neutralise les acides produits par les bactéries de la transpiration. Mais il est **basique**. Une étude de référence en cosmétologie a montré que le pH naturel de la surface de la peau est en moyenne **inférieur à 5**, c'est-à-dire légèrement acide. Une solution de bicarbonate, elle, se situe autour de 8.
 
-Sur la peau fine des aisselles, souvent rasée ou épilée, cet écart fragilise la barrière cutanée. D'où notre indice de preuve **Prometteur** : le mécanisme est solide et les témoignages sont très nombreux, mais il existe peu d'études cliniques dédiées au bicarbonate sous les bras. C'est le même réflexe que pour tous les remèdes beauté qui circulent en ligne, comme [l'huile de ricin sur les cils](/beaute-naturelle/huile-de-ricin-cils/) : vérifier avant d'adopter.
+Sur la peau fine des aisselles, souvent rasée ou épilée, cet écart fragilise la barrière cutanée. Nous le classons donc en **Prometteur** : le mécanisme est solide et les témoignages sont très nombreux, mais il existe peu d'études cliniques dédiées au bicarbonate sous les bras. C'est le même réflexe que pour tous les remèdes beauté qui circulent en ligne, comme [l'huile de ricin sur les cils](/beaute-naturelle/huile-de-ricin-cils/) : vérifier avant d'adopter.
 
 ![Deux flacons de soin à côté d'une fleur blanche sur une table en bois](https://images.unsplash.com/photo-1598779795578-2afceafed88e "Clarita|peonyyy")
 
@@ -94,6 +94,6 @@ Certaines personnes transpirent beaucoup, et aucun déodorant, maison ou non, ne
 
 ![Des savons faits main empilés](https://images.unsplash.com/photo-1542038335240-86aea625b913 "Annie Spratt|anniespratt")
 
-## Notre conclusion
+## Si le bicarbonate vous irrite
 
-Si le bicarbonate vous irrite, ce n'est pas une phase à dépasser : votre peau vous dit qu'il est trop basique pour elle. La recette karité, coco et fécule est douce, simple, se conserve bien, et suffit à la plupart des personnes au quotidien.
+Des rougeurs sous les bras avec un déodorant au bicarbonate signalent souvent qu'il est trop basique pour votre peau. La recette karité, coco et fécule est plus douce, se conserve bien et suffit à la plupart des personnes au quotidien.

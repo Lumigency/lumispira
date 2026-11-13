@@ -9,7 +9,7 @@ evidence:
   claim: "Mélanger eau de Javel et vinaigre dégage un gaz toxique"
   level: 5
 topics: ["Sécurité des produits", "Vinaigre blanc"]
-tiphNote: "S'il y a une seule chose à retenir de toute la rubrique Maison, c'est celle-là : la Javel ne se mélange jamais avec rien. Le reste, on peut en discuter. Ça, non."
+tiphNote: "De toute la rubrique Maison, retenez au moins ceci : la Javel ne se mélange jamais avec rien."
 cover:
   id: "1737372805905-be0b91ec86fb"
   alt: "Des gants et une éponge posés sur le bord d'une baignoire"
@@ -45,7 +45,7 @@ Le vinaigre blanc pour le calcaire, l'eau de Javel pour désinfecter : les deux 
 
 L'eau de Javel contient de l'hypochlorite de sodium. Au contact d'un **acide**, comme le vinaigre ou les détartrants, elle libère du **chlore gazeux**. Ce gaz irrite fortement les yeux, la gorge et les poumons.
 
-D'où notre indice **Prouvé** : c'est une réaction chimique connue, et les autorités sanitaires de plusieurs pays mettent en garde contre ce mélange.
+Sur notre échelle, cela donne **Prouvé** : c'est une réaction chimique connue, et les autorités sanitaires de plusieurs pays mettent en garde contre ce mélange.
 
 ![Des voilages blancs soulevés par l'air d'une fenêtre ouverte](https://images.unsplash.com/photo-1780155968749-2b45bcd44884 "Jon Tyson|jontyson")
 
@@ -84,6 +84,6 @@ Sortez à l'air libre et aérez la pièce. Si la toux persiste ou si vous avez d
 
 ![Une fenêtre ouverte avec un rideau](https://images.unsplash.com/photo-1547166993-fc34f81b9aec "Lotus Design N Print|lotusdnp")
 
-## Notre conclusion
+## Javel et vinaigre, vinaigre et bicarbonate
 
-Contrairement au duo [vinaigre et bicarbonate](/maison-naturelle/vinaigre-blanc-et-bicarbonate/), simplement inutile, le mélange Javel et vinaigre est dangereux. La règle tient en une phrase : l'eau de Javel ne se mélange jamais avec rien.
+Le duo [vinaigre et bicarbonate](/maison-naturelle/vinaigre-blanc-et-bicarbonate/) est simplement inutile. Le mélange Javel et vinaigre, lui, est dangereux : l'eau de Javel ne se mélange avec aucun autre produit.

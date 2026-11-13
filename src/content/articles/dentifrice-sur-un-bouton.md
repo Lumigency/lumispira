@@ -52,7 +52,7 @@ Il n'existe **aucune étude** qui ait testé le dentifrice sur l'acné. Ce que l
 - du **bicarbonate** ou du **peroxyde d'hydrogène** dans les versions blanchissantes, trop agressifs pour une peau enflammée ;
 - du **fluor**, utile pour les dents mais associé dans des cas décrits à des irritations autour de la bouche.
 
-Le bouton peut sembler plus plat le lendemain : c'est la surface de la peau qui a été desséchée, pas l'inflammation qui a été soignée. D'où notre indice **Non démontré**.
+Le bouton peut sembler plus plat le lendemain : c'est la surface de la peau qui a été desséchée, pas l'inflammation qui a été soignée. Sur notre échelle, cela donne **Non démontré**.
 
 ## Le vrai risque : la marque après le bouton
 
@@ -69,6 +69,6 @@ Si les boutons sont nombreux, douloureux ou laissent des marques, c'est le momen
 
 ![Gros plan sur une brosse à dents et un tube de dentifrice](https://images.unsplash.com/photo-1549924327-093737b3bb46 "Rich Smith|richwilliamsmith")
 
-## Notre conclusion
+## Le bon réflexe
 
-Le dentifrice sur un bouton est une idée reçue tenace, mais sans aucune preuve, et avec un vrai risque d'irritation et de marque. Gardez votre dentifrice pour vos dents, et misez sur un soin local éprouvé ou un patch.
+Gardez votre dentifrice pour vos dents. Sur un bouton, un soin local éprouvé ou un patch fait mieux, sans risque d'irritation ni de marque.

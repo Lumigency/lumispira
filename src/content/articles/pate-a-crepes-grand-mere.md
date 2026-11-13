@@ -9,7 +9,7 @@ evidence:
   claim: "Il faut laisser reposer la pâte à crêpes"
   level: 2
 topics: ["Recettes simples", "Recettes d’antan"]
-tiphNote: "La pâte qui repose une heure pendant que tout le monde trépigne dans la cuisine ? Vous avez désormais le droit de passer directement à la poêle, la science est de votre côté. Et la première crêpe ratée n'est pas un échec : c'est celle du cuisinier, elle se mange debout."
+tiphNote: "La pâte qui repose une heure pendant que tout le monde trépigne dans la cuisine ? Vous avez désormais le droit de passer directement à la poêle, la science est de votre côté. Et la première crêpe ratée revient au cuisinier, qui la mange debout."
 cover:
   id: "1564988208597-e5c88b4cd007"
   alt: "Des crêpes servies sur une assiette blanche"
@@ -67,13 +67,13 @@ En février 2006, le séminaire de gastronomie moléculaire de l'INRAE s'est pen
 - les **crêpes issues de la pâte reposée** sont décrites comme **plus souples** ;
 - mais la **majorité des goûteurs ont préféré le goût** de la crêpe faite **sans repos**.
 
-Le compte rendu reste prudent : certaines données manquent, et une seconde série de tests a donné des différences moins nettes. D'où notre indice **Fragile** : rien ne montre que le repos rend les crêpes meilleures, seulement qu'il change un peu leur texture.
+Le compte rendu reste prudent : certaines données manquent, et une seconde série de tests a donné des différences moins nettes. Nous le classons donc en **Fragile** : rien ne montre que le repos rend les crêpes meilleures, seulement qu'il change un peu leur texture.
 
 ## Pourquoi la pâte change en reposant
 
 La farine contient des protéines et de l'amidon. Les protéines s'hydratent vite, l'amidon beaucoup plus lentement. Pendant le repos, la farine continue d'absorber le liquide : la pâte s'épaissit, et les petits grumeaux ont le temps de se défaire.
 
-En clair, le repos est surtout utile si votre pâte a quelques grumeaux, ou si vous aimez les crêpes moelleuses. Sinon, vous pouvez cuire tout de suite.
+Le repos est surtout utile si votre pâte a quelques grumeaux, ou si vous aimez les crêpes moelleuses. Sinon, vous pouvez cuire tout de suite.
 
 ![De la farine et un œuf posés sur un plan de travail](https://images.unsplash.com/photo-1513553016575-0ccd93e15315 "Elle Hughes|elletakesphotos")
 
@@ -97,6 +97,6 @@ La recette de base, sans sucre, se prête à tout : sucrez et citron, confiture,
 
 Et s'il vous reste du pain dur plutôt que de la pâte, la même logique de grand-mère s'applique au [pain perdu](/recettes-grand-mere/pain-perdu-recette-grand-mere/).
 
-## Notre conclusion
+## Avec ou sans repos
 
-La pâte à crêpes de grand-mère tient en quatre ingrédients et dix minutes. Le repos n'est pas une obligation : il donne des crêpes plus souples, pas forcément meilleures. Ce qui compte vraiment, c'est une pâte lisse, une poêle bien chaude et une main légère sur le beurre.
+Si vous avez une heure devant vous, laissez reposer la pâte pour des crêpes plus souples. Sinon, cuisez tout de suite, avec une pâte lisse, une poêle bien chaude et très peu de beurre.

@@ -9,7 +9,7 @@ evidence:
   claim: "Les oignons font pleurer à cause d'un gaz libéré à la découpe"
   level: 5
 topics: ["Recettes simples", "Recettes d’antan"]
-tiphNote: "Si vous pleurez en coupant vos oignons, ce n'est pas de l'émotion, c'est de la chimie. Pour le reste, la seule vraie règle, c'est la patience : des oignons pressés font une soupe pressée."
+tiphNote: "Si vous pleurez en coupant vos oignons, c'est la chimie qui travaille. Pour le reste, la seule vraie règle, c'est la patience : des oignons pressés font une soupe pressée."
 cover:
   id: "1560963689-b9e9773ff232"
   alt: "Un bol de soupe aux oignons"
@@ -81,7 +81,7 @@ D'où notre indice **Prouvé** : le mécanisme est bien connu des chimistes, et 
 - **Un oignon froid** : passé au réfrigérateur, il pourrait libérer moins de gaz, le froid le rendant moins volatil.
 - **Des lunettes de piscine** : peu élégantes, mais très efficaces.
 
-## Le secret de la soupe : la patience
+## Des oignons cuits 30 à 40 minutes
 
 Ce qui fait une bonne soupe à l'oignon, ce sont des oignons **dorés et fondants**, pas brûlés. Il faut les laisser cuire **à feu doux, 30 à 40 minutes**, en remuant régulièrement. C'est long, mais c'est là que se crée tout le goût.
 
@@ -93,6 +93,6 @@ Pour le liquide, un [bouillon de légumes maison](/recettes-grand-mere/bouillon-
 
 Le pain de la veille est parfait pour le gratiné : il tient mieux dans la soupe sans se déliter. C'est la même logique anti-gaspi que pour le [pain perdu](/recettes-grand-mere/pain-perdu-recette-grand-mere/). Une couche généreuse de comté ou de gruyère, quelques minutes sous le gril, et la soupe est prête.
 
-## Notre conclusion
+## Pour une soupe réussie
 
-La soupe à l'oignon gratinée demande peu d'ingrédients et beaucoup de patience. Coupez vos oignons avec un couteau bien aiguisé et sortis du réfrigérateur, laissez-les dorer doucement, utilisez un bon bouillon, et finissez avec du pain de la veille et du fromage. C'est la cuisine de grand-mère dans ce qu'elle a de plus simple.
+Coupez les oignons avec un couteau bien aiguisé, laissez-les dorer 30 à 40 minutes à feu doux, mouillez avec un bon bouillon, puis gratinez avec du pain de la veille et du fromage.

@@ -9,7 +9,7 @@ evidence:
   claim: "Le pain rassis fait un meilleur pain perdu que le pain frais"
   level: 3
 topics: ["Recettes simples", "Recettes d’antan", "Petit-déjeuner"]
-tiphNote: "Le pain dur au fond de la corbeille n'est pas un reste, c'est un goûter qui attend son heure. Gardez juste la main légère sur le trempage : on veut du moelleux, pas une éponge."
+tiphNote: "Le pain dur au fond de la corbeille fera un très bon goûter. Gardez juste la main légère sur le trempage : on veut du moelleux, pas une éponge."
 cover:
   id: "1515948578606-e129bb3f01f4"
   alt: "Des tranches de pain perdu sur une assiette grise"
@@ -65,7 +65,7 @@ Selon une étude publiée par Too Good To Go en mai 2025 :
 - la première raison citée est l'**achat en trop grande quantité** ;
 - et **68 %** de ceux qui en jettent le font parce que le pain est devenu **sec ou rassis**.
 
-Autrement dit, le pain qu'on jette est souvent exactement celui qui ferait le meilleur pain perdu.
+Le pain qu'on jette est souvent exactement celui qui ferait le meilleur pain perdu.
 
 ![Gros plan sur une miche de pain](https://images.unsplash.com/photo-1740501543020-ed3fd100fbe6 "MeSSrro|messrro")
 
@@ -89,6 +89,6 @@ Nature, il est déjà délicieux. Pour un goûter de grand-mère, ajoutez des fr
 
 Vous avez plutôt de la pâte qu'un reste de pain ? Notre [pâte à crêpes de grand-mère](/recettes-grand-mere/pate-a-crepes-grand-mere/) se fait en dix minutes.
 
-## Notre conclusion
+## La prochaine fois que le pain durcit
 
-Le pain perdu, c'est la preuve qu'une recette anti-gaspi peut être un vrai plaisir. Gardez votre pain de la veille, trempez-le juste ce qu'il faut, et faites-le dorer doucement au beurre. Quinze minutes, et un reste devient le meilleur moment de la journée.
+Gardez le pain de la veille ou de l'avant-veille, trempez-le quelques secondes de chaque côté et faites-le dorer à feu moyen : comptez quinze minutes en tout.

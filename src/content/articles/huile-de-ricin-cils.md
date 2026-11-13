@@ -48,7 +48,7 @@ L'hypothèse de la pousse repose sur un enchaînement de deux études qui ne por
 1. En 2012, des chercheurs ont montré qu'une molécule appelée **prostaglandine D2** freine la pousse des cheveux et se trouve en plus grande quantité sur le cuir chevelu des hommes atteints de calvitie.
 2. En 2015, une étude **sur ordinateur** (modélisation, sans aucun test chez l'humain) a suggéré que l'acide ricinoléique pourrait bloquer la production de cette molécule.
 
-C'est tout. Il n'existe pas, à notre connaissance, d'essai clinique comparant des cils traités à l'huile de ricin à des cils non traités. D'où notre indice : **Non démontré**.
+Il n'existe pas, à notre connaissance, d'essai clinique comparant des cils traités à l'huile de ricin à des cils non traités. Indice retenu : **Non démontré**.
 
 ![Une femme se maquille les yeux devant un miroir](https://images.unsplash.com/photo-1583241801076-37b30763b0ff "Kelly Sikkema|kellysikkema")
 
@@ -80,6 +80,6 @@ Pour les sourcils, vous pouvez appliquer un peu plus d'huile et masser légèrem
 
 ![Des produits de beauté vus du dessus](https://images.unsplash.com/photo-1512207426415-91c2e14fbe36 "Annie Spratt|anniespratt")
 
-## Notre conclusion
+## Si vous cherchez une vraie pousse
 
-L'huile de ricin est un bon soin gainant, simple et bon marché, mais pas un sérum de pousse. Si vous l'aimez, gardez-la dans votre routine pour la souplesse et la brillance de vos cils. Si vous cherchez une vraie pousse, sache que seul un médicament sur prescription a fait ses preuves, avec des effets indésirables à discuter avec un médecin. Pour d'autres ingrédients passés au tamis, comme [le vinaigre de cidre sur les cheveux](/beaute-naturelle/vinaigre-de-cidre-cheveux/), explorez la rubrique [Beauté naturelle](/beaute-naturelle/).
+Si vous aimez l'huile de ricin, gardez-la pour la souplesse et la brillance de vos cils. Pour une vraie pousse, seul un médicament sur prescription a fait ses preuves, avec des effets indésirables à discuter avec un médecin. Pour d'autres ingrédients passés au tamis, comme [le vinaigre de cidre sur les cheveux](/beaute-naturelle/vinaigre-de-cidre-cheveux/), explorez la rubrique [Beauté naturelle](/beaute-naturelle/).

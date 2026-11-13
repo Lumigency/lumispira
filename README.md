@@ -86,3 +86,13 @@ Les ingrédients sont reconnus par mot-clé dans `src/components/Ingredients.ast
 - **Articles** : seuls les articles **publiés** dans Sanity arrivent sur le site. Au build, `scripts/sanity-pull.mjs` les récupère et les convertit en Markdown dans `src/content/articles/_sanity/` (dossier ignoré par Git). Un article publié dans Sanity remplace la version du dépôt qui a la même adresse.
 - **Idées de sujets** : type « Idée de sujet » avec un statut (proposée, validée, rédigée, refusée). La tâche planifiée du lundi et du jeudi rédige un brouillon à partir de l'idée validée la plus prioritaire.
 - Si Sanity est injoignable, le build continue avec les articles du dépôt.
+
+### Relecture « anti-IA » (unslop)
+
+Avant de publier un article, vérifier qu'il évite ces tics d'écriture :
+- pas de section « Notre conclusion » qui redit le verdict : le verdict est déjà en haut ; finir sur un conseil concret, sous un intertitre précis (« Quand l'utiliser », « Si vous vous lancez »…) ;
+- pas de « ce n'est pas X, c'est Y » ni de « ni X ni Y » décoratifs (un seul par article au maximum, s'il sert vraiment) ;
+- pas de révélation après deux-points (« Le secret : … », « La règle tient en une phrase : … ») ni de phrase de chute en forme de maxime ;
+- pas de superlatifs vides (« imbattable », « star », « super-pouvoirs », « miracle ») : dire ce que le produit fait, chiffres à l'appui ;
+- varier la phrase qui annonce l'indice de preuve ;
+- n'ajouter aucun fait, chiffre ou anecdote qui ne vienne pas d'une source ou de Tiph.

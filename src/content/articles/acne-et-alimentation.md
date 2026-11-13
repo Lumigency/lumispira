@@ -82,6 +82,6 @@ C'est l'idée reçue la plus ancienne, et paradoxalement la moins bien étudiée
 
 ![Une salade de légumes verts et orange dans un bol blanc](https://images.unsplash.com/photo-1592578630143-fac65cda7a67 "Ravi Sharma|ravinepz")
 
-## Notre conclusion
+## Ce qu'on peut changer, et quand consulter
 
-L'acné n'est pas une punition pour ce qu'on mange. Mais l'alimentation peut faire pencher la balance : les sucres rapides ont les données les plus sérieuses, les produits laitiers une association plus fragile, et le chocolat seul est largement innocenté faute de preuves. Si votre acné est étendue, douloureuse ou laisse des marques, consultez : des traitements efficaces existent. Retrouvez tous nos dossiers dans la rubrique [Peau & acné](/peau-acne/).
+Limiter les sucres rapides est le levier alimentaire le mieux étayé. Pour les produits laitiers, les données restent plus fragiles, et rien ne justifie de bannir le chocolat. Si votre acné est étendue, douloureuse ou laisse des marques, consultez : des traitements efficaces existent. Nos autres dossiers sont dans la rubrique [Peau & acné](/peau-acne/).

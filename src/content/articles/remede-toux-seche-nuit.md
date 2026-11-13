@@ -96,6 +96,6 @@ D'après les recommandations du NHS, il faut voir un médecin si la toux **dure 
 
 ![Un pot en céramique, un pichet et des tranches de citron](https://images.unsplash.com/photo-1484406528157-81e9e4d24931 "Hans Vivek|oneshotespresso")
 
-## Notre conclusion
+## Le soir venu
 
-Contre la toux sèche nocturne, le remède de grand-mère le plus simple est aussi le plus solide : une cuillère de miel avant de dormir, à partir d'un an. Ajoutez une boisson tiède, un oreiller de plus et une chambre bien aérée. Laissez tomber l'oignon, et consultez si la toux s'installe.
+Une cuillère de miel avant de dormir, à partir d'un an, une boisson tiède, un oreiller de plus et une chambre aérée. L'oignon peut rester dans la cuisine. Si la toux s'installe, consultez.

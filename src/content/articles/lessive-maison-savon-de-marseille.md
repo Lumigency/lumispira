@@ -98,6 +98,6 @@ Si vous cherchez surtout à réduire les ingrédients controversés et les embal
 
 ![Un panier à linge blanc à côté d'un lave-linge jaune](https://images.unsplash.com/photo-1585318518669-3365d350fcfa "Anca Gabriela Zosin|agzed")
 
-## Notre conclusion
+## Si vous vous lancez
 
-La lessive maison au savon de Marseille n'est ni une arnaque ni une solution miracle. Elle peut faire l'affaire pour du linge peu sale dans une eau douce. Pour le blanc, les taches ou une eau calcaire, elle montre vite ses limites. Si vous vous lancez, gardez la recette simple, sans huiles essentielles, et surveillez votre linge et votre machine.
+Réservez-la au linge peu sale et à une eau douce : pour le blanc, les taches ou une eau calcaire, elle montre vite ses limites. Gardez la recette simple, sans huiles essentielles, et surveillez votre linge et votre machine.

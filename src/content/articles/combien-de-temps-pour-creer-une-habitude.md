@@ -9,7 +9,7 @@ evidence:
   claim: "Il faut 21 jours pour créer une habitude"
   level: 1
 topics: ["Habitudes", "Motivation et procrastination"]
-tiphNote: "Oubliez les 21 jours : une habitude prend le temps qu'il lui faut. Commencez petit, accrochez-la à un moment de votre journée, et pardonnez-vous les jours ratés. Ce n'est pas une course, c'est une balade."
+tiphNote: "Oubliez les 21 jours : une habitude prend le temps qu'il lui faut. Commencez petit, accrochez-la à un moment de votre journée, et pardonnez-vous les jours ratés."
 cover:
   id: "1700864182167-a619bf74f46c"
   alt: "Une tasse de café et un carnet sur une table, devant une cheminée"
@@ -59,7 +59,7 @@ Les résultats :
 - les habitudes simples, comme boire de l'eau, devenaient automatiques plus vite que les plus exigeantes, comme les abdominaux ;
 - **rater une occasion ne changeait presque rien** à la progression.
 
-Un détail honnête : l'étude portait sur un petit groupe, surtout des étudiants, et seule une partie des participants a fourni des données assez complètes pour calculer cette durée. Le chiffre de 66 jours est donc un ordre de grandeur, pas une nouvelle règle magique.
+Une limite à connaître : l'étude portait sur un petit groupe, surtout des étudiants, et seule une partie des participants a fourni des données assez complètes pour calculer cette durée. Le chiffre de 66 jours est donc un ordre de grandeur.
 
 ## Ce qu'il faut retenir
 
@@ -69,7 +69,7 @@ Une habitude ne s'installe pas en un nombre fixe de jours. Elle s'installe **pro
 
 ### 1. Choisissez une version minuscule
 
-Commencez par une version si petite qu'elle semble presque ridicule : deux minutes de lecture, une seule pompe, un verre d'eau. L'objectif des premières semaines n'est pas le résultat, c'est la **répétition**. Envie de yoga ? Commencez par dérouler votre tapis chaque matin, même sans séance ; notre guide pour [bien choisir son tapis](/bons-plans/tapis-de-yoga-comment-choisir/) vous évite les mauvais achats.
+Commencez par une version si petite qu'elle semble presque ridicule : deux minutes de lecture, une seule pompe, un verre d'eau. Les premières semaines, visez la **répétition** plutôt que le résultat. Envie de yoga ? Commencez par dérouler votre tapis chaque matin, même sans séance ; notre guide pour [bien choisir son tapis](/bons-plans/tapis-de-yoga-comment-choisir/) vous évite les mauvais achats.
 
 ### 2. Accrochez-la à un moment fixe
 
@@ -91,6 +91,6 @@ Si le stress vous pousse à chercher des solutions express, lisez aussi notre an
 
 ![Un agenda ouvert pour suivre ses habitudes](https://images.unsplash.com/photo-1569360368368-7d00bbdebe33 "Prophsee Journals|prophsee")
 
-## Notre conclusion
+## Pour démarrer cette semaine
 
-Oubliez les 21 jours. Une habitude prend en moyenne plus de deux mois à s'installer, parfois beaucoup plus, et c'est normal. Ce qui fait la différence, ce n'est pas la volonté, c'est une version minuscule de l'habitude, accrochée à un moment fixe de votre journée, répétée sans culpabilité quand vous ratez.
+Comptez en moyenne plus de deux mois pour qu'une habitude s'installe, parfois beaucoup plus. Commencez par une version minuscule, accrochez-la à un moment fixe de votre journée, et reprenez le lendemain quand vous ratez un jour.

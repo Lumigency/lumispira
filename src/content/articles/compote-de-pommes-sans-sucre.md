@@ -9,13 +9,13 @@ evidence:
   claim: "Une compote de pommes n'a pas besoin de sucre ajouté pour être sucrée"
   level: 4
 topics: ["Recettes simples", "Recettes d’antan", "Petit-déjeuner"]
-tiphNote: "Le sucre dans la compote, c'est souvent une habitude plus qu'un besoin. Misez sur des pommes bien mûres et une pincée de cannelle : vos papilles s'habituent plus vite qu'on ne le croit, promis."
+tiphNote: "Le sucre dans la compote, c'est souvent une habitude plus qu'un besoin. Misez sur des pommes bien mûres et une pincée de cannelle : laissez à vos papilles quelques jours pour s'habituer."
 cover:
   id: "1664196500111-cc5770c4bd2c"
   alt: "Un panier rempli de pommes rouges et vertes"
   credit: "Clay Banks"
   handle: "claybanks"
-verdict: "Pas besoin de sucre : les pommes en contiennent déjà naturellement, environ 11 g pour 100 g de compote. Le secret d'une compote douce, c'est de mélanger les variétés et de choisir des pommes bien mûres. Vingt-cinq minutes suffisent."
+verdict: "Pas besoin de sucre : les pommes en contiennent déjà naturellement, environ 11 g pour 100 g de compote. Pour une compote douce, mélangez les variétés et de choisir des pommes bien mûres. Vingt-cinq minutes suffisent."
 keyPoints:
   - "Une compote du commerce sans sucres ajoutés contient environ 11 g de sucres pour 100 g, tous apportés par les pommes."
   - "Mélangez une pomme douce et une pomme acidulée pour une compote équilibrée."
@@ -63,7 +63,7 @@ D'où notre indice **Solide** : une compote faite uniquement avec des pommes est
 
 ![Des pommes rouges dans un panier en osier](https://images.unsplash.com/photo-1613061527119-56ad37b8a581 "Vera De|veruschkade")
 
-## Le secret : le mélange des variétés
+## Mélanger les variétés de pommes
 
 Ce qui fait une bonne compote sans sucre, c'est le choix des pommes :
 
@@ -83,6 +83,6 @@ Une pincée de **cannelle** ou une demi-gousse de **vanille** donnent une impres
 
 Nature, tiède ou froide, la compote se suffit à elle-même. Elle accompagne aussi très bien un yaourt et une poignée de [granola maison peu sucré](/recettes-grand-mere/granola-maison-peu-sucre/), une [crêpe de grand-mère](/recettes-grand-mere/pate-a-crepes-grand-mere/) ou une tranche de [pain perdu](/recettes-grand-mere/pain-perdu-recette-grand-mere/).
 
-## Notre conclusion
+## Pour toute la semaine
 
-Une compote de pommes n'a pas besoin de sucre pour être douce. Choisissez des pommes mûres, mélangez les variétés, ajoutez une pincée de cannelle, et laissez cuire doucement. Vingt-cinq minutes, et vous avez un dessert de grand-mère qui plaît à toute la famille.
+Un kilo de pommes donne quatre à six pots. Ils se gardent 4 à 5 jours au réfrigérateur, ou plusieurs mois au congélateur.

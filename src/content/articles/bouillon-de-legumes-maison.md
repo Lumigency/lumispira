@@ -9,7 +9,7 @@ evidence:
   claim: "Un bouillon cube apporte beaucoup de sel"
   level: 5
 topics: ["Recettes simples", "Recettes d’antan"]
-tiphNote: "Je sais, le cube est pratique. Mais une casserole qui frémit le dimanche, c'est deux litres de bouillon pour la semaine et une cuisine qui sent bon. Et un bac à glaçons rempli de bouillon, c'est le cube de grand-mère, version maligne."
+tiphNote: "Je sais, le cube est pratique. Mais une casserole qui frémit le dimanche, c'est deux litres de bouillon pour la semaine et une cuisine qui sent bon. Et un bac à glaçons rempli de bouillon vous fait des cubes maison."
 cover:
   id: "1741796105489-33ea406ac1b7"
   alt: "Une soupe de légumes aux carottes et aux herbes"
@@ -70,7 +70,7 @@ Prenons un bouillon cube de bœuf parmi les plus vendus. D'après sa fiche sur O
 - il contient **45,7 g de sel pour 100 g**, soit presque la moitié de son poids ;
 - un cube de 10 g se dilue dans un demi-litre d'eau, et **un bol de 25 cl** de bouillon préparé apporte donc **environ 2 g de sel**.
 
-Santé publique France recommande de **ne pas dépasser 5 g de sel par jour**, et rappelle que le bouillon fait partie des aliments qui apportent beaucoup de sel « caché ». Un seul bol représente donc près de la moitié de la limite quotidienne. D'où notre indice **Prouvé** : c'est écrit sur l'étiquette.
+Santé publique France recommande de **ne pas dépasser 5 g de sel par jour**, et rappelle que le bouillon fait partie des aliments qui apportent beaucoup de sel « caché ». Un seul bol représente donc près de la moitié de la limite quotidienne. Indice retenu : **Prouvé**. C'est écrit sur l'étiquette.
 
 ![Des carottes et des poireaux sur un étal de marché](https://images.unsplash.com/photo-1471193945509-9ad0617afabf "Peter Wendt|peterwendt")
 
@@ -98,6 +98,6 @@ Le grand avantage du bouillon maison, c'est que **vous salez à la fin**, selon 
 
 Et pour finir le repas en douceur, une [compote de pommes sans sucre ajouté](/recettes-grand-mere/compote-de-pommes-sans-sucre/) se prépare dans la même casserole, une fois le bouillon filtré.
 
-## Notre conclusion
+## Côté organisation
 
-Un bouillon cube, c'est pratique, mais c'est surtout du sel. Le bouillon maison demande quinze minutes de préparation et de la patience pendant qu'il frémit. En échange, vous avez deux litres d'un bouillon parfumé, dont vous maîtrisez le sel, et qui se congèle pour les soirs pressés.
+Comptez quinze minutes de préparation, puis 45 minutes de frémissement. Vous obtenez deux litres de bouillon dont vous dosez le sel, à congeler en portions pour les soirs pressés.

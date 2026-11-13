@@ -47,7 +47,7 @@ L'origine exacte est floue. Le remède est souvent rattaché aux anciennes croya
 
 Un rhume est une infection par des **virus** qui se transmettent par les gouttelettes et par les mains, puis se multiplient dans le nez et la gorge. Pour qu'un oignon agisse, il faudrait qu'il atteigne ces virus. Posé sous la plante des pieds, il n'a aucun moyen de le faire.
 
-Il n'existe d'ailleurs **aucune étude** ayant testé ce remède. La **National Onion Association**, qui représente les producteurs d'oignons américains et aurait tout intérêt à vanter leurs vertus, indique elle-même qu'il n'y a aucune preuve qu'un oignon coupé absorbe les germes. D'où notre indice **Non démontré**.
+Il n'existe d'ailleurs **aucune étude** ayant testé ce remède. La **National Onion Association**, qui représente les producteurs d'oignons américains et aurait tout intérêt à vanter leurs vertus, indique elle-même qu'il n'y a aucune preuve qu'un oignon coupé absorbe les germes. Indice retenu : **Non démontré**.
 
 Pourquoi certaines personnes ont-elles l'impression que ça marche ? Parce qu'un rhume guérit **tout seul** en une à deux semaines. Ce qu'on fait juste avant d'aller mieux semble souvent avoir marché.
 
@@ -68,6 +68,6 @@ Un rhume banal ne nécessite pas de consultation. Il faut en revanche voir un m�
 
 ![Une paire de chaussettes](https://images.unsplash.com/photo-1615486364462-ef6363adbc18 "Mockup Graphics|mockupgraphics")
 
-## Notre conclusion
+## Faut-il essayer quand même ?
 
-L'oignon dans les chaussettes fait partie des remèdes de grand-mère attachants, mais sans aucune preuve. Il ne fait probablement pas de mal, ni de bien. Gardez vos oignons pour la soupe, et misez sur le repos, le miel et un nez bien dégagé.
+Il ne fait probablement ni mal ni bien. Contre le rhume, misez plutôt sur le repos, le miel et un nez bien dégagé.

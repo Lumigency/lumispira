@@ -1,7 +1,7 @@
 ---
 title: "Vinaigre blanc : ce qu'il nettoie vraiment, et les surfaces à ne jamais toucher"
 seoTitle: "Vinaigre blanc : usages qui marchent et surfaces à éviter"
-description: "Calcaire, vitres, bouilloire : le vinaigre blanc est redoutable. Mais il abîme le marbre, certains joints et les élastiques. Le guide des bons usages et dosages."
+description: "Calcaire, vitres, bouilloire : le vinaigre blanc fait très bien le travail, mais il abîme le marbre, certains joints et les élastiques. Bons usages et dosages."
 category: maison-naturelle
 date: 2026-11-04
 author: redaction
@@ -9,7 +9,7 @@ evidence:
   claim: "Le vinaigre blanc dissout le calcaire"
   level: 5
 topics: ["Vinaigre blanc", "Cuisine et salle de bain"]
-tiphNote: "Le vinaigre blanc est un super allié, mais ce n'est pas une baguette magique. Sur le calcaire, il est imbattable. Sur le plan de travail en marbre, laissez-le dans le placard : votre marbre vous remerciera."
+tiphNote: "Contre le calcaire, difficile de faire mieux pour le prix. Sur un plan de travail en marbre, en revanche, laissez-le dans le placard : votre marbre vous remerciera."
 cover:
   id: "1528740561666-dc2479dc08ab"
   alt: "Deux flacons pulvérisateurs bruns sur une table en bois"
@@ -41,7 +41,7 @@ Une bouteille à un ou deux euros qui détartre, dégraisse et désodorise : le 
 
 ## Pourquoi il marche si bien contre le calcaire
 
-Le calcaire est surtout du carbonate de calcium. L'acide acétique du vinaigre le **dissout**. C'est une réaction chimique simple et bien connue, d'où notre indice **Prouvé** sur cette action. C'est là que le vinaigre blanc est imbattable.
+Le calcaire est surtout du carbonate de calcium. L'acide acétique du vinaigre le **dissout**. C'est une réaction chimique simple et bien connue, d'où notre indice **Prouvé** sur cette action.
 
 L'association de consommateurs belge écoconso conseille un vinaigre d'alcool autour de **8 % d'acide acétique**, et jamais en dessous de 5 %.
 
@@ -85,6 +85,6 @@ Le vinaigre a aussi sa place dans la salle de bain côté beauté, en [rinçage 
 
 ![De l'eau qui jaillit d'un pommeau de douche sur un mur carrelé](https://images.unsplash.com/photo-1685949546169-0d6e2505acae "Igal Ness|igalness")
 
-## Notre conclusion
+## Où l'utiliser, où l'éviter
 
-Le vinaigre blanc est le meilleur allié contre le calcaire, et un bon dégraissant. Ce n'est pas un produit universel : il attaque le marbre et les pierres calcaires, et il ne remplace pas un désinfectant. Utilisé seul, au bon endroit et au bon dosage, il remplace pourtant une bonne partie de vos produits ménagers.
+Contre le calcaire et pour dégraisser, le vinaigre blanc fait très bien le travail. Gardez-le loin du marbre et des pierres calcaires, et ne comptez pas sur lui pour désinfecter.

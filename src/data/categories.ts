@@ -100,7 +100,7 @@ export const CATEGORY_CONTENT: Record<CategoryKey, CategoryContent> = {
     lede: "Habitudes, motivation, stress, confiance en soi. Le développement personnel sans gourou, avec les études qui tiennent et les mythes à oublier.",
     intro: `
 <h2>Le développement personnel sans les raccourcis</h2>
-<p>« Il faut 21 jours pour créer une habitude », « se lever à 5 heures change une vie », « il suffit de visualiser pour réussir » : le développement personnel est rempli de règles simples qui rassurent, mais qui reposent rarement sur des preuves. Le problème n'est pas qu'elles soient fausses, c'est qu'elles vous font culpabiliser quand elles ne marchent pas.</p>
+<p>« Il faut 21 jours pour créer une habitude », « se lever à 5 heures change une vie », « il suffit de visualiser pour réussir » : le développement personnel est rempli de règles simples qui rassurent, mais qui reposent rarement sur des preuves. Et quand elles ne marchent pas, c'est vous qui culpabilisez.</p>
 <p>Notre approche : partir de ce que la psychologie, les sciences du comportement et la recherche sur le sommeil ont réellement mesuré, et le traduire en méthodes concrètes, adaptées à une vraie vie avec des imprévus. On garde aussi une place à la sagesse des pratiques anciennes, comme la méditation ou l'écriture introspective, en distinguant ce qui est démontré de ce qui relève de l'expérience personnelle.</p>
 <h2>Les sujets que l'on creuse</h2>
 <p>La formation des habitudes, la gestion du stress, la motivation et la procrastination, les routines du matin et du soir, la confiance en soi, et les livres de développement personnel qui valent vraiment le détour.</p>`,
