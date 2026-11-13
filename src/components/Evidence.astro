@@ -1,12 +1,12 @@
 ---
 import { EVIDENCE } from '../config/site';
 import Gauge from './Gauge.astro';
-interface Props { claim: string; level: number }
-const { claim, level } = Astro.props;
+interface Props { claim: string; level: number; inline?: boolean }
+const { claim, level, inline = false } = Astro.props;
 const levels = [1, 2, 3, 4, 5] as const;
 const current = EVIDENCE[level as keyof typeof EVIDENCE];
 ---
-<aside class="evidence" aria-label="Indice de preuve">
+<aside class:list={['evidence', { 'evidence-inline': inline }]} aria-label="Indice de preuve">
   <div class="evidence-top">
     <p class="evidence-claim">« {claim} »</p>
     <Gauge level={level} label={`Indice de preuve : ${current.label}`} />

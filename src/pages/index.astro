@@ -1,25 +1,22 @@
 ---
 import Base from '../layouts/Base.astro';
-import Fiche from '../components/Fiche.astro';
 import Gauge from '../components/Gauge.astro';
 import Illus from '../components/Illus.astro';
 import Avatar from '../components/Avatar.astro';
 import { getCollection } from 'astro:content';
 import { CATEGORIES, CATEGORY_KEYS, EVIDENCE, SITE } from '../config/site';
+import { img, srcset } from '../lib/unsplash';
 
 const all = (await getCollection('articles')).sort((a, b) => (b.data.updated ?? b.data.date).valueOf() - (a.data.updated ?? a.data.date).valueOf());
-const sieved = all.filter((a) => a.data.evidence).slice(0, 4);
-const latest = all.slice(0, 6);
+// Une à la une (article mis en avant, sinon le plus récent avec photo), deux moyens, puis les verdicts
+const withCover = all.filter((a) => a.data.cover);
+const lead = all.find((a) => a.data.featured && a.data.cover) ?? withCover[0];
+const seconds = withCover.filter((a) => a !== lead).slice(0, 2);
+const shown = new Set([lead, ...seconds]);
+const sieved = all.filter((a) => a.data.evidence && !shown.has(a)).slice(0, 6);
+const href = (a: (typeof all)[number]) => `/${a.data.category}/${a.id}/`;
+const lvl = (a: (typeof all)[number]) => EVIDENCE[(a.data.evidence?.level ?? 3) as 1].label;
 
-const blurbs: Record<string, string> = {
-  sante: 'Compléments, plantes, sommeil : les études avant les promesses.',
-  'peau-acne': 'Acné, boutons, rougeurs : les idées reçues démêlées.',
-  'beaute-naturelle': 'Les ingrédients naturels et les cosmétiques maison qui marchent.',
-  'recettes-grand-mere': 'Recettes simples et remèdes d’antan, passés au tamis.',
-  'maison-naturelle': 'Vinaigre blanc, bicarbonate, savon noir : ce qui nettoie vraiment.',
-  'developpement-personnel': 'Habitudes et mental, sans gourou.',
-  'bons-plans': 'Les réductions qui valent le coup, et nos guides d’achat.',
-};
 ---
 <Base title={`${SITE.name} : le média bien-être qui passe tout au tamis`} description={SITE.description}>
   <section class="hero">
@@ -38,42 +35,62 @@ const blurbs: Record<string, string> = {
     </div>
   </section>
 
-  <div class="wrap sieve-wrap">
-      <div class="sieve sieve-strip">
-        <div class="sieve-head">
-          <h2>Récemment passé au tamis</h2>
-          <span>Indice de preuve</span>
-        </div>
-        {sieved.map((a) => (
-          <a class="sieve-row" href={`/${a.data.category}/${a.id}/`}>
-            <span class="sieve-claim">{a.data.evidence!.claim}</span>
-            <Gauge level={a.data.evidence!.level} label={`Indice de preuve : ${EVIDENCE[a.data.evidence!.level as 1].label}`} />
-            <span class="sieve-level">{EVIDENCE[a.data.evidence!.level as 1].label}</span>
+  <section class="section front" aria-labelledby="front-title">
+    <div class="wrap">
+      <h2 id="front-title" class="sr-only">À la une</h2>
+      {lead && (
+        <article class="front-lead">
+          <a class="front-lead-img" href={href(lead)} tabindex="-1" aria-hidden="true">
+            <img src={img(lead.data.cover!.id, 960, 640)} srcset={srcset(lead.data.cover!.id, [640, 960, 1280], 3 / 2)} sizes="(max-width: 860px) 100vw, 640px" width="960" height="640" alt="" fetchpriority="high" decoding="async" />
           </a>
+          <div class="front-lead-body">
+            <p class="front-kicker"><span class="dot" style={`background:${CATEGORIES[lead.data.category].color}`}></span>{CATEGORIES[lead.data.category].name}</p>
+            <h3><a href={href(lead)}>{lead.data.title}</a></h3>
+            <p class="front-verdict">{lead.data.verdict}</p>
+            {lead.data.evidence && <p class="front-level"><Gauge level={lead.data.evidence.level} label={`Indice de preuve : ${lvl(lead)}`} /> Indice de preuve : <b>{lvl(lead)}</b></p>}
+          </div>
+        </article>
+      )}
+      <div class="front-seconds">
+        {seconds.map((a) => (
+          <article class="front-second">
+            <a href={href(a)} tabindex="-1" aria-hidden="true"><img src={img(a.data.cover!.id, 640, 400)} srcset={srcset(a.data.cover!.id, [480, 640, 960], 16 / 10)} sizes="(max-width: 860px) 100vw, 600px" width="640" height="400" alt="" loading="lazy" decoding="async" /></a>
+            <p class="front-kicker"><span class="dot" style={`background:${CATEGORIES[a.data.category].color}`}></span>{CATEGORIES[a.data.category].name}{a.data.evidence && <> · {lvl(a)}</>}</p>
+            <h3><a href={href(a)}>{a.data.title}</a></h3>
+          </article>
         ))}
       </div>
-  </div>
 
-  <nav class="rubriques wrap" aria-label="Rubriques">
-    {CATEGORY_KEYS.map((k) => (
-      <a class={`rubrique ${k === 'bons-plans' ? 'deals' : ''}`} href={`/${k}/`} style={`--tint:${CATEGORIES[k].soft}`}>
-        <Illus name={k} class="rubrique-illus" />
-        <strong>{CATEGORIES[k].name}</strong>
-        <span>{blurbs[k]}</span>
-      </a>
-    ))}
-  </nav>
-
-  <section class="section">
-    <div class="wrap">
-      <Illus name="sprig" class="sprig" />
-      <div class="section-head">
-        <h2>Les derniers articles</h2>
-        <a href="/blog/">Tous les articles</a>
+      <div class="verdicts">
+        <div class="section-head">
+          <h2>Derniers verdicts</h2>
+          <a href="/blog/">Tous les articles</a>
+        </div>
+        <ul>
+          {sieved.map((a) => (
+            <li>
+              <a href={href(a)}>
+                <span class="verdict-claim">{a.data.evidence!.claim}</span>
+                <span class="verdict-title">{a.data.title}</span>
+              </a>
+              <span class="verdict-level"><Gauge level={a.data.evidence!.level} label={`Indice de preuve : ${lvl(a)}`} />{lvl(a)}</span>
+            </li>
+          ))}
+        </ul>
       </div>
-      <ul class="fiche-list">{latest.map((a) => <Fiche article={a} />)}</ul>
     </div>
   </section>
+
+  <nav class="rubrique-band" aria-label="Rubriques">
+    <div class="wrap">
+      <p class="rubrique-band-label">Les rubriques</p>
+      <ul>
+        {CATEGORY_KEYS.map((k) => (
+          <li><a class={k === 'bons-plans' ? 'is-deals' : undefined} href={`/${k}/`}><span class="dot" style={`background:${CATEGORIES[k].color}`}></span>{CATEGORIES[k].name}</a></li>
+        ))}
+      </ul>
+    </div>
+  </nav>
 
   <section class="section team-band" aria-labelledby="team-title">
     <div class="wrap team-band-inner">
@@ -93,7 +110,7 @@ const blurbs: Record<string, string> = {
   <section class="section manifesto" aria-labelledby="method-title">
     <div class="wrap">
       <div>
-        <h2 id="method-title">Ni gourou, ni blouse blanche.</h2>
+        <h2 id="method-title">Notre méthode</h2>
         <p style="margin-top:1.25rem">Le bien-être en ligne se partage entre des sites médicaux qui parlent comme des notices et des comptes inspirants qui ne vérifient rien. Lumispira est entre les deux : la chaleur d'un média que vous avez envie de lire, et l'exigence d'une rédaction qui lit les études.</p>
         <p>Chaque article répond à la même question : est-ce que ça marche, pour qui, et à quel prix ? <a href="/methode/">Lire notre charte éditoriale</a>.</p>
       </div>

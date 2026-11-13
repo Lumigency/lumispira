@@ -618,3 +618,46 @@ a:hover { color: var(--herb-ink); }
 .about-faces b { color: var(--ink); font-size: var(--t-base); }
 @media (max-width: 720px) { .team-band-inner { grid-template-columns: 1fr; gap: 1.5rem; } .team-band-faces .avatar { width: 104px; height: 104px; font-size: 2rem; } }
 .team-band .eyebrow { font-size: var(--t-xs); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--herb-ink); margin: 0; }
+
+/* ── Accueil hiérarchisé ─────────────────────────────── */
+.front { padding-top: clamp(2.5rem, 5vw, 4rem); }
+.front .dot, .rubrique-band .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; flex: none; }
+.front-kicker { display: flex; align-items: center; gap: .5rem; font-size: var(--t-xs); font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-soft); margin: 0 0 .6rem; }
+.front-lead { display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; padding-bottom: clamp(2rem, 4vw, 3rem); border-bottom: 1px solid var(--line); }
+.front-lead-img img, .front-second img { width: 100%; height: auto; display: block; border-radius: 6px; background: var(--oat-soft); object-fit: cover; }
+.front-lead-img img { aspect-ratio: 3 / 2; }
+.front-lead h3 { font-size: var(--t-xl); line-height: 1.08; margin: 0 0 1rem; }
+.front-lead h3 a, .front-second h3 a { text-decoration: none; }
+.front-lead h3 a:hover, .front-second h3 a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+.front-verdict { color: var(--ink-soft); font-size: var(--t-base); line-height: 1.55; margin: 0 0 1rem; max-width: 52ch; }
+.front-level { display: flex; align-items: center; gap: .6rem; font-size: var(--t-sm); color: var(--ink-soft); margin: 0; }
+.front-level b { color: var(--ink); }
+.front-seconds { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 4vw, 3rem); padding: clamp(2rem, 4vw, 3rem) 0; border-bottom: 1px solid var(--line); }
+.front-second img { aspect-ratio: 16 / 10; margin-bottom: 1rem; }
+.front-second h3 { font-size: var(--t-md); line-height: 1.2; margin: 0; }
+.verdicts { padding-top: clamp(2rem, 4vw, 3rem); }
+.verdicts ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(1.5rem, 4vw, 3rem); }
+.verdicts li { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1rem 0; border-top: 1px solid var(--line); }
+.verdicts li a { text-decoration: none; display: flex; flex-direction: column; gap: .2rem; }
+.verdict-claim { font-family: var(--f-display); font-size: var(--t-md); line-height: 1.2; }
+.verdicts li a:hover .verdict-claim { text-decoration: underline; }
+.verdict-title { font-size: var(--t-xs); color: var(--ink-soft); }
+.verdict-level { display: flex; flex-direction: column; align-items: flex-end; gap: .25rem; font-size: var(--t-xs); color: var(--ink-soft); flex: none; }
+.rubrique-band { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 1.4rem 0; margin-top: clamp(2.5rem, 5vw, 4rem); }
+.rubrique-band .wrap { display: flex; align-items: center; gap: 1.2rem 2rem; flex-wrap: wrap; }
+.rubrique-band-label { font-size: var(--t-xs); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--herb-ink); margin: 0; }
+.rubrique-band ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; }
+.rubrique-band a { display: inline-flex; align-items: center; gap: .45rem; text-decoration: none; font-family: var(--f-display); font-size: 1.12rem; }
+.rubrique-band a:hover { text-decoration: underline; }
+.rubrique-band a.is-deals { background: var(--pollen); padding: .25rem .8rem; border-radius: 999px; }
+@media (max-width: 860px) {
+  .front-lead, .front-seconds, .verdicts ul { grid-template-columns: 1fr; }
+}
+
+/* ── Article allégé : moins d'encadrés ───────────────── */
+.evidence-inline { border: 0; border-top: 1px solid var(--line); border-radius: 0; background: transparent; padding: 1.1rem 0 0; margin: 1.25rem 0 0; }
+.evidence-inline .evidence-claim { font-size: var(--t-base); }
+.ingredients-strip { background: transparent; border: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); border-radius: 0; padding: 1.2rem 0 1rem; }
+.ingredients-strip svg circle:first-child { fill: var(--card); }
+.author-box { border: 0; border-top: 1px solid var(--line); border-radius: 0; background: transparent; padding: 1.5rem 0 0; }
+.sources { margin-top: 2.5rem; }
