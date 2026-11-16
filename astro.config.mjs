@@ -8,10 +8,17 @@ import rehypeUnsplash from './src/lib/rehype-unsplash.mjs';
 // Date de dernière modification de chaque article (updated, sinon date) pour le sitemap
 const ARTICLES_DIR = './src/content/articles';
 const lastmod = {};
-for (const file of fs.readdirSync(ARTICLES_DIR).filter((f) => f.endsWith('.md'))) {
-  const src = fs.readFileSync(path.join(ARTICLES_DIR, file), 'utf8');
+// Articles du dépôt + articles Sanity récupérés au build (src/content/articles/_sanity)
+const SANITY_DIR = path.join(ARTICLES_DIR, '_sanity');
+const articleFiles = [
+  ...fs.readdirSync(ARTICLES_DIR).filter((f) => f.endsWith('.md')).map((f) => path.join(ARTICLES_DIR, f)),
+  ...(fs.existsSync(SANITY_DIR) ? fs.readdirSync(SANITY_DIR).filter((f) => f.endsWith('.md')).map((f) => path.join(SANITY_DIR, f)) : []),
+];
+for (const filePath of articleFiles) {
+  const file = path.basename(filePath);
+  const src = fs.readFileSync(filePath, 'utf8');
   const cat = src.match(/^category:\s*(\S+)/m)?.[1];
-  const date = src.match(/^updated:\s*(\S+)/m)?.[1] ?? src.match(/^date:\s*(\S+)/m)?.[1];
+  const date = (src.match(/^updated:\s*(\S+)/m)?.[1] ?? src.match(/^date:\s*(\S+)/m)?.[1])?.replace(/['"]/g, '');
   if (cat && date) lastmod[`/${cat}/${file.replace(/\.md$/, '')}/`] = new Date(date).toISOString();
 }
 

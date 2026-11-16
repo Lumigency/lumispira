@@ -96,3 +96,11 @@ Avant de publier un article, vérifier qu'il évite ces tics d'écriture :
 - pas de superlatifs vides (« imbattable », « star », « super-pouvoirs », « miracle ») : dire ce que le produit fait, chiffres à l'appui ;
 - varier la phrase qui annonce l'indice de preuve ;
 - n'ajouter aucun fait, chiffre ou anecdote qui ne vienne pas d'une source ou de Tiph.
+
+## Jour J : mise en ligne SEO
+
+1. Domaine relié dans Vercel (projet lumispira), puis `SITE.url` mis à jour dans `src/config/site.ts` et redirection 301 de lumispira.vercel.app vers le domaine.
+2. `indexable: true` dans `src/config/site.ts` : canonical, robots « index, follow, max-image-preview:large », robots.txt ouvert et plan du site déclaré.
+3. Google Search Console : propriété de domaine (vérification DNS), envoi de `/sitemap-index.xml`, demande d'indexation de l'accueil et des 5 articles phares.
+4. Test PageSpeed Insights et Rich Results Test sur l'accueil, une recette et un article, avec les vraies photos.
+5. Bing Webmaster Tools (import depuis Search Console).

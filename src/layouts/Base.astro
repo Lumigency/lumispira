@@ -65,6 +65,7 @@ const baseLd = [
     <meta name="description" content={description} />
     {!noindex && <link rel="canonical" href={canonical} />}
     {(noindex || !SITE.indexable) && <meta name="robots" content={SITE.indexable ? 'noindex, follow' : 'noindex, nofollow'} />}
+    {!noindex && SITE.indexable && <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />}
     <meta property="og:site_name" content={SITE.name} />
     <meta property="og:locale" content={SITE.locale} />
     <meta property="og:type" content={type} />

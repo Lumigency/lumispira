@@ -68,6 +68,8 @@ Les limites sont réelles : les études sont petites, l'une n'a été présenté
 | Bouton rouge, dur, sans tête | Faible, mais évite d'y toucher |
 | Kyste profond et douloureux | Pratiquement aucun : rien à absorber en surface |
 
+Si vos boutons reviennent souvent, le patch ne traite pas la cause : on a regardé ce que l'alimentation y change dans notre dossier [acné et alimentation](/peau-acne/acne-et-alimentation/), et pourquoi il vaut mieux éviter [le dentifrice sur un bouton](/peau-acne/dentifrice-sur-un-bouton/).
+
 ## Et les patchs « actifs » ou à micro-aiguilles ?
 
 Certains patchs contiennent de l'acide salicylique, de l'huile de tea tree ou de minuscules pointes censées faire pénétrer les actifs. Les données actuelles ne permettent pas de dire qu'ils font mieux qu'un patch hydrocolloïde simple, et les actifs ajoutés peuvent irriter. Le patch le plus simple est souvent le meilleur choix.

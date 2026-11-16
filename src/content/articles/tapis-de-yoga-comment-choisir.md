@@ -80,3 +80,5 @@ Les lignes d'alignement imprimées, les sangles de transport « exclusives » et
 ## Les bons plans
 
 Les offres du moment sur des tapis qui correspondent à ces critères sont regroupées sur [notre page bons plans](/bons-plans/), avec leur date de validité.
+
+Et si votre vraie difficulté est de dérouler le tapis régulièrement, notre article sur [le temps qu'il faut pour créer une habitude](/developpement-personnel/combien-de-temps-pour-creer-une-habitude/) donne une méthode simple pour tenir.

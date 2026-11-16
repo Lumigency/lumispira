@@ -94,7 +94,7 @@ if (d.recipe && d.recipe.kind === 'food') {
     '@type': 'Recipe',
     name: d.title,
     description: d.description,
-    author: author.kind === 'team' ? { '@type': 'Organization', name: `${author.name} ${SITE.name}` } : { '@type': 'Person', name: author.name },
+    author: author.kind === 'team' ? { '@type': 'Organization', name: `${author.name} ${SITE.name}`, url: `${SITE.url}${authorHref}` } : { '@type': 'Person', name: author.name, url: `${SITE.url}${authorHref}` },
     datePublished: d.date.toISOString(),
     prepTime: d.recipe.prepTime,
     totalTime: totalTime(d.recipe.prepTime, d.recipe.cookTime),
