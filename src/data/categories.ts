@@ -120,7 +120,7 @@ export const CATEGORY_CONTENT: Record<CategoryKey, CategoryContent> = {
 <p>Nos <strong>guides d'achat</strong> vous expliquent les critères qui comptent vraiment pour choisir un complément, un tapis de yoga ou un soin bio, pour que vous puissiez juger par vous-même, même sans passer par nos liens.</p>
 <h2>Comment on gagne de l'argent, en clair</h2>
 <p>Certains liens de cette rubrique sont des liens d'affiliation : si vous achetez, la marque nous verse une commission, sans surcoût pour vous. C'est ce qui finance le média. Mais aucune marque ne choisit les produits recommandés, et un produit peut être déconseillé même s'il nous rapporterait. Tout est détaillé sur <a href="/transparence/">notre page transparence</a>.</p>`,
-    topics: ['Compléments alimentaires', 'Visage et peau', 'Soin du corps', 'Produits bien-être', 'Livres et podcasts'],
+    topics: ['Compléments alimentaires', 'Visage et peau', 'Cheveux', 'Soin du corps', 'Produits bien-être', 'Livres et podcasts'],
     faq: [
       { q: 'Les bons plans sont-ils sponsorisés ?', a: "Les offres peuvent passer par des liens d'affiliation, ce qui est toujours indiqué. En revanche, aucune marque ne paie pour apparaître dans nos sélections ou pour obtenir un meilleur classement." },
       { q: 'Les codes promo sont-ils vérifiés ?', a: "Oui, chaque offre affiche sa date de validité. Une offre expirée est retirée de la page." },
