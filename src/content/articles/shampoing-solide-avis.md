@@ -2,13 +2,13 @@
 title: "Shampoing solide : plus économique et plus écologique ? Ce qu'ont montré les tests"
 seoTitle: "Shampoing solide : avis, économie réelle et bon usage"
 description: "Un pain de shampoing solide remplacerait deux flacons. Les tests de l'UFC-Que Choisir disent autre chose. Lavage, prix réel, écologie et conseils pour bien le choisir."
-category: cheveux
+category: beaute-naturelle
 date: 2026-12-30
 author: redaction
 evidence:
   claim: "Un shampoing solide remplace deux flacons de shampoing liquide"
   level: 1
-topics: ["Lavage et shampoing", "Idées reçues"]
+topics: ["Cheveux"]
 tiphNote: "Si vous aimez le shampoing solide, gardez-le : il lave bien et il voyage sans fuir dans la trousse de toilette. Pour qu'il dure, faites-le sécher sur un porte-savon qui s'égoutte, loin du jet de la douche."
 cover:
   id: "1567110684145-43024ecf0fa7"
@@ -67,13 +67,13 @@ Le shampoing solide peut donc avoir de bonnes raisons d'être dans votre douche,
 
 Le pain supprime le flacon et pèse moins lourd à transporter. Mais l'UFC-Que Choisir rappelle que l'essentiel de l'impact environnemental d'un shampoing vient de la **phase d'utilisation**, c'est-à-dire de l'eau chaude qui coule pendant le lavage. Cette part peut effacer la différence entre solide et liquide.
 
-Le geste qui pèse le plus est donc de **couper l'eau pendant que vous faites mousser**, quel que soit le shampoing. Laver vos cheveux un peu moins souvent, si votre cuir chevelu le supporte, joue aussi : on a fait le point dans notre article sur [la fréquence de lavage](/cheveux/laver-ses-cheveux-moins-souvent/).
+Le geste qui pèse le plus est donc de **couper l'eau pendant que vous faites mousser**, quel que soit le shampoing. Laver vos cheveux un peu moins souvent, si votre cuir chevelu le supporte, joue aussi : on a fait le point dans notre article sur [la fréquence de lavage](/beaute-naturelle/laver-ses-cheveux-moins-souvent/).
 
 ![Une main tient un pain de shampoing solide mouillé](https://images.unsplash.com/photo-1650543679355-0fcf8a621d1a "everdrop GmbH|everdrop")
 
 ## Bien le choisir
 
-- **Shampoing ou savon ?** Un shampoing solide contient des tensioactifs, comme un liquide. Un savon saponifié, parfois vendu « pour cheveux », est basique, alors que le cheveu et le cuir chevelu sont légèrement acides : il peut laisser les cheveux rêches. On explique ce rôle du pH dans notre article sur [le vinaigre de cidre](/cheveux/vinaigre-de-cidre-cheveux/).
+- **Shampoing ou savon ?** Un shampoing solide contient des tensioactifs, comme un liquide. Un savon saponifié, parfois vendu « pour cheveux », est basique, alors que le cheveu et le cuir chevelu sont légèrement acides : il peut laisser les cheveux rêches. On explique ce rôle du pH dans notre article sur [le vinaigre de cidre](/beaute-naturelle/vinaigre-de-cidre-cheveux/).
 - **Les huiles essentielles.** 60 Millions de consommateurs conseille de regarder leur présence et les mises en garde de l'emballage : certains produits sont déconseillés aux enfants et aux femmes enceintes ou allaitantes.
 - **Le prix au gramme.** Comparez avec le flacon de la même marque, en gardant en tête qu'un pain fait rarement plus qu'un flacon.
 

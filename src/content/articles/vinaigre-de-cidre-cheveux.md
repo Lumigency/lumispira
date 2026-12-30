@@ -2,13 +2,13 @@
 title: "Vinaigre de cidre sur les cheveux : efficace ? Ce que dit la science"
 seoTitle: "Vinaigre de cidre cheveux : efficace ? Avis et dosage"
 description: "Le rinçage au vinaigre de cidre rendrait les cheveux brillants et le cuir chevelu sain. Ce qui est plausible, ce qui est exagéré, le bon dosage et les risques."
-category: cheveux
+category: beaute-naturelle
 date: 2026-11-02
 author: tiphaine
 evidence:
   claim: "Un rinçage au vinaigre de cidre rend les cheveux plus brillants"
   level: 2
-topics: ["Soins maison", "Lavage et shampoing"]
+topics: ["Cheveux", "Cosmétiques maison"]
 tiphNote: "Le rinçage au vinaigre de cidre est un joli geste de soin, à condition de rester modeste dans ses attentes. Diluez bien, rincez à l'eau claire, et observez vos cheveux : ce sont eux qui auront le dernier mot."
 cover:
   id: "1556037843-347ddff9f4b0"

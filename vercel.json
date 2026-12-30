@@ -10,9 +10,9 @@
       "permanent": false
     },
     {
-      "source": "/beaute-naturelle/vinaigre-de-cidre-cheveux/",
-      "destination": "/cheveux/vinaigre-de-cidre-cheveux/",
-      "permanent": true
+      "source": "/cheveux/:path*",
+      "destination": "/beaute-naturelle/:path*",
+      "permanent": false
     },
     {
       "source": "/protocoles/",

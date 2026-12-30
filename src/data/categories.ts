@@ -27,23 +27,6 @@ export const CATEGORY_CONTENT: Record<CategoryKey, CategoryContent> = {
     ],
     aside: { title: "L'indice de preuve", text: "Chaque article affiche un indice de 1 à 5 sur son affirmation principale. Il mesure la solidité des études, pas notre enthousiasme." },
   },
-  cheveux: {
-    h1: 'Cheveux au naturel : ce qui marche vraiment',
-    lede: "Bains d'huile, shampoings solides, rinçages, fréquence de lavage. Les soins naturels des cheveux, avec ce qu'en disent les études et les dermatologues.",
-    intro: `
-<h2>Pourquoi une rubrique cheveux</h2>
-<p>Les cheveux attirent autant de conseils que la peau, et autant d'idées reçues : les cheveux « s'habitueraient » à être lavés moins souvent, une huile ferait pousser plus vite, un shampoing solide durerait deux fois plus longtemps. Certains de ces conseils tiennent la route, d'autres ne reposent sur rien.</p>
-<p>On applique ici la même méthode que partout ailleurs : les études publiées, l'avis des dermatologues, les tests des associations de consommateurs, et un <a href="/methode/#indice">indice de preuve</a> pour chaque affirmation. Le cuir chevelu est de la peau : quand il démange, pèle ou que les cheveux tombent en quantité, on vous renvoie vers un médecin.</p>
-<h2>Ce que vous trouverez ici</h2>
-<p>Les huiles végétales et la bonne façon de les utiliser, le lavage (fréquence, shampoing solide ou liquide, rinçages), les soins maison simples et sûrs, et les gestes qui abîment la fibre sans qu'on s'en rende compte.</p>`,
-    topics: ['Huiles et bains d\'huile', 'Lavage et shampoing', 'Soins maison', 'Cuir chevelu', 'Idées reçues'],
-    faq: [
-      { q: 'Une huile peut-elle faire pousser les cheveux ?', a: "Aucune huile végétale n'a montré d'effet solide sur la pousse chez l'humain. Les huiles agissent surtout sur la fibre : souplesse, brillance, moins de casse au démêlage. Une chute importante ou soudaine mérite un avis médical." },
-      { q: 'Faut-il laver ses cheveux moins souvent ?', a: "Ça dépend de votre cuir chevelu et de votre type de cheveux. Les dermatologues conseillent de laver quand les cheveux sont sales ou gras, et rien ne montre qu'espacer les lavages fait produire moins de sébum." },
-      { q: 'Les soins naturels conviennent-ils à tous les cheveux ?', a: "Pas tous. Une huile lourde alourdit des cheveux fins, une huile essentielle peut irriter un cuir chevelu sensible. Pour chaque soin, nous indiquons à qui il convient et les précautions à prendre." },
-    ],
-    aside: { title: 'Le bon réflexe', text: "Démangeaisons qui durent, plaques, chute de cheveux en quantité : c'est l'affaire d'un médecin ou d'un dermatologue, pas d'une huile." },
-  },
   'peau-acne': {
     h1: 'Acné et problèmes de peau : démêler le vrai du faux',
     lede: "Boutons, acné adulte, rougeurs, peau grasse ou sensible. Les causes, les idées reçues, et ce qui aide vraiment, d'après les études et les recommandations des dermatologues.",
@@ -80,16 +63,16 @@ export const CATEGORY_CONTENT: Record<CategoryKey, CategoryContent> = {
   },
   'beaute-naturelle': {
     h1: 'Beauté naturelle : les ingrédients au banc d’essai',
-    lede: "Huiles végétales, actifs naturels, routines de soin : ce qu'ils font vraiment pour votre visage et votre corps, et ce qui relève du marketing.",
+    lede: "Huiles végétales, actifs naturels, routines de soin : ce qu'ils font vraiment pour votre peau et vos cheveux, et ce qui relève du marketing.",
     intro: `
 <h2>La beauté naturelle mérite mieux que des promesses</h2>
-<p>Huile de ricin pour les cils, bakuchiol à la place du rétinol, déodorant maison : la beauté naturelle regorge de conseils qui se transmettent d'un réseau social à l'autre sans que personne ne vérifie. Certains sont excellents. D'autres ne font rien. Quelques-uns irritent la peau.</p>
+<p>Huile de ricin pour les cils, bakuchiol à la place du rétinol, vinaigre de cidre pour les cheveux : la beauté naturelle regorge de conseils qui se transmettent d'un réseau social à l'autre sans que personne ne vérifie. Certains sont excellents. D'autres ne font rien. Quelques-uns irritent la peau.</p>
 <p>On applique ici la même exigence qu'en santé : ce que dit la recherche en dermatologie et en cosmétologie, ce que dit l'usage traditionnel, les risques (allergies, photosensibilité, irritation), puis un verdict. Et parce que la beauté se vit aussi, on vous dit comment utiliser un ingrédient pour en tirer le meilleur, avec des gestes précis.</p>
 <h2>Nos sujets de prédilection</h2>
-<p>Les huiles végétales et leurs vrais usages, les actifs naturels qui ont des études derrière eux, la lecture des listes d'ingrédients (INCI), les cosmétiques bio et leurs labels, et les routines simples pour les peaux sensibles.</p>
+<p>Les huiles végétales et leurs vrais usages, les soins des cheveux (bain d'huile, lavage, shampoing solide), les actifs naturels qui ont des études derrière eux, la lecture des listes d'ingrédients (INCI), les cosmétiques bio et leurs labels, et les routines simples pour les peaux sensibles.</p>
 <h2>Les cosmétiques maison</h2>
 <p>Déodorant, baume, gommage : on partage des formules courtes, de préférence sans eau pour se passer de conservateur, avec les quantités précises, la durée de conservation réaliste et les erreurs à éviter. Un cosmétique maison mal formulé peut irriter ou se contaminer vite : chaque recette est expliquée pour être sûre.</p>`,
-    topics: ['Huiles végétales', 'Cosmétiques maison', 'Cils et sourcils', 'Peau sensible', 'Labels bio', 'Lire une liste INCI'],
+    topics: ['Huiles végétales', 'Cosmétiques maison', 'Cheveux', 'Cils et sourcils', 'Peau sensible', 'Labels bio', 'Lire une liste INCI'],
     faq: [
       { q: 'Un cosmétique naturel est-il forcément meilleur ?', a: "Non. Un ingrédient naturel peut être très efficace, sans effet, ou allergisant, comme certaines huiles essentielles. Ce qui compte, c'est la formule, la concentration et votre peau. Nos articles jugent l'ingrédient, pas son origine." },
       { q: 'Comment savoir si un ingrédient me convient ?', a: "Avant toute nouvelle huile ou tout soin maison, faites un test sur une petite zone, par exemple le pli du coude, et attendez 48 heures. En cas de rougeur ou de démangeaison, n'utilisez pas le produit." },

@@ -2,13 +2,13 @@
 title: "Bain d'huile pour les cheveux : comment le faire, et quelle huile choisir"
 seoTitle: "Bain d'huile cheveux : méthode, huiles et fréquence"
 description: "Le bain d'huile avant shampoing protège-t-il vraiment les cheveux ? Ce que montrent les études sur l'huile de coco, la méthode pas à pas et les erreurs à éviter."
-category: cheveux
+category: beaute-naturelle
 date: 2026-12-30
 author: tiphaine
 evidence:
   claim: "Un bain d'huile de coco avant le shampoing limite l'abîmement des cheveux"
   level: 3
-topics: ["Huiles et bains d'huile", "Soins maison"]
+topics: ["Cheveux", "Huiles végétales"]
 tiphNote: "C'est mon rituel de la semaine : un bain d'huile, puis un shampoing seulement quand les cheveux en ont vraiment besoin. Commencez avec très peu d'huile, sur les longueurs et les pointes. Vous pourrez toujours en remettre la semaine suivante, alors qu'une tête trop huilée demande deux shampoings."
 cover:
   id: "1792071569385-5d38c88dadcd"
@@ -92,7 +92,7 @@ Une fois par semaine convient à la plupart des cheveux. Plus souvent, vous risq
 - **Les huiles essentielles ajoutées « pour la pousse ».** Elles peuvent irriter le cuir chevelu et ne s'utilisent jamais pures.
 - **Compter sur l'huile contre une chute de cheveux.** Une chute importante ou soudaine a souvent une cause médicale, et c'est l'affaire d'un médecin.
 
-Le bain d'huile se marie bien avec un lavage espacé, si votre cuir chevelu le supporte : on a regardé ce qu'en disent les dermatologues dans notre article sur [la fréquence de lavage des cheveux](/cheveux/laver-ses-cheveux-moins-souvent/).
+Le bain d'huile se marie bien avec un lavage espacé, si votre cuir chevelu le supporte : on a regardé ce qu'en disent les dermatologues dans notre article sur [la fréquence de lavage des cheveux](/beaute-naturelle/laver-ses-cheveux-moins-souvent/).
 
 ## Pour bien démarrer
 

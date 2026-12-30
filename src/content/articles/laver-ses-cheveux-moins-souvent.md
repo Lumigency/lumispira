@@ -2,13 +2,13 @@
 title: "Laver ses cheveux moins souvent : est-ce que le cuir chevelu « s'habitue » ?"
 seoTitle: "Laver ses cheveux moins souvent : bonne idée ou mythe ?"
 description: "Espacer les shampoings rendrait les cheveux moins gras avec le temps. Ce que disent les dermatologues et les études, et comment trouver le bon rythme pour vous."
-category: cheveux
+category: beaute-naturelle
 date: 2026-12-30
 author: redaction
 evidence:
   claim: "Espacer les shampoings habitue le cuir chevelu à produire moins de sébum"
   level: 1
-topics: ["Lavage et shampoing", "Idées reçues", "Cuir chevelu"]
+topics: ["Cheveux"]
 tiphNote: "Moi, je lave mes cheveux quand ils sont vraiment sales, deux fois par semaine au maximum, et ça me va très bien. Ce rythme n'a rien d'une règle : si votre cuir chevelu gratte ou graisse au bout d'un jour, lavez-le, sans culpabiliser."
 cover:
   id: "1717160675489-7779f2c91999"
@@ -76,8 +76,8 @@ Espacer les lavages reste un bon choix pour beaucoup de cheveux secs, bouclés o
 
 - **Regardez votre cuir chevelu**, pas le calendrier. Il gratte, sent, ou les racines collent : c'est le moment de laver.
 - **Lavez la racine, protégez les pointes.** Un peu de shampoing sur le cuir chevelu suffit, la mousse qui coule nettoie les longueurs.
-- **Entre deux lavages**, un bain d'huile sur les pointes nourrit sans graisser les racines. On explique comment dans notre article sur [le bain d'huile](/cheveux/bain-d-huile-cheveux/).
-- **Côté produits**, un shampoing doux suffit pour la plupart des cheveux. Si vous hésitez avec un shampoing solide, on a regardé [ce qu'il vaut vraiment](/cheveux/shampoing-solide-avis/).
+- **Entre deux lavages**, un bain d'huile sur les pointes nourrit sans graisser les racines. On explique comment dans notre article sur [le bain d'huile](/beaute-naturelle/bain-d-huile-cheveux/).
+- **Côté produits**, un shampoing doux suffit pour la plupart des cheveux. Si vous hésitez avec un shampoing solide, on a regardé [ce qu'il vaut vraiment](/beaute-naturelle/shampoing-solide-avis/).
 
 Des démangeaisons qui durent, des plaques ou des pellicules épaisses demandent un avis médical : cela peut être une dermite séborrhéique ou un psoriasis, qui se soignent.
 

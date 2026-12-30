@@ -82,4 +82,4 @@ Pour les sourcils, vous pouvez appliquer un peu plus d'huile et masser légèrem
 
 ## Si vous cherchez une vraie pousse
 
-Si vous aimez l'huile de ricin, gardez-la pour la souplesse et la brillance de vos cils. Pour une vraie pousse, seul un médicament sur prescription a fait ses preuves, avec des effets indésirables à discuter avec un médecin. Pour d'autres ingrédients passés au tamis, comme [le vinaigre de cidre sur les cheveux](/cheveux/vinaigre-de-cidre-cheveux/), explorez notre rubrique [Cheveux au naturel](/cheveux/).
+Si vous aimez l'huile de ricin, gardez-la pour la souplesse et la brillance de vos cils. Pour une vraie pousse, seul un médicament sur prescription a fait ses preuves, avec des effets indésirables à discuter avec un médecin. Pour d'autres ingrédients passés au tamis, comme [le vinaigre de cidre sur les cheveux](/beaute-naturelle/vinaigre-de-cidre-cheveux/), explorez la rubrique [Beauté naturelle](/beaute-naturelle/).
