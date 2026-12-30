@@ -7,6 +7,10 @@ export const SITE = {
   url: 'https://lumispira.vercel.app',
   // Refonte en cours : false = site caché de Google. Passer à true le jour du lancement.
   indexable: false,
+  // Robots des IA, appliqué seulement quand indexable = true.
+  // aiSearch : moteurs de réponse qui citent et renvoient vers le site (ChatGPT Search, Perplexity, Claude…).
+  // aiTraining : collecte pour entraîner des modèles. Choix éditorial, sans effet sur Google Search.
+  ai: { search: true, training: true },
   locale: 'fr_FR',
   lang: 'fr',
   tagline: 'Le bien-être, passé au tamis.',

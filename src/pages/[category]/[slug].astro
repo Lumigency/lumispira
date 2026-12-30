@@ -51,11 +51,14 @@ const related = (await getCollection('articles', (a) => a.id !== article.id))
 
 const articleLd: Record<string, unknown> = {
   '@context': 'https://schema.org',
-  '@type': d.category === 'sante' || d.category === 'peau-acne' ? 'MedicalWebPage' : 'Article',
+  // Article pour tous (éligible aux résultats « article ») ; les sujets santé gardent en plus MedicalWebPage
+  '@type': d.category === 'sante' || d.category === 'peau-acne' ? ['Article', 'MedicalWebPage'] : 'Article',
+  '@id': `${url}#article`,
   headline: d.title,
   description: d.description,
   url,
   mainEntityOfPage: url,
+  isPartOf: { '@id': `${SITE.url}/#website` },
   inLanguage: 'fr-FR',
   datePublished: d.date.toISOString(),
   dateModified: (d.updated ?? d.date).toISOString(),

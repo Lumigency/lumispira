@@ -104,3 +104,12 @@ Avant de publier un article, vérifier qu'il évite ces tics d'écriture :
 3. Google Search Console : propriété de domaine (vérification DNS), envoi de `/sitemap-index.xml`, demande d'indexation de l'accueil et des 5 articles phares.
 4. Test PageSpeed Insights et Rich Results Test sur l'accueil, une recette et un article, avec les vraies photos.
 5. Bing Webmaster Tools (import depuis Search Console).
+
+## Robots des IA (après lancement)
+
+`SITE.ai` dans `src/config/site.ts` règle deux choses séparément, et ne s'applique que lorsque `indexable: true` :
+
+- `search` : les moteurs de réponse qui citent et renvoient vers les articles (OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-SearchBot…). À garder sur `true` pour apparaître dans ChatGPT Search, Perplexity ou Claude.
+- `training` : la collecte pour entraîner des modèles (GPTBot, ClaudeBot, Google-Extended, CCBot…). Choix éditorial : `false` ne change rien au référencement Google ni aux AI Overviews, qui dépendent de Googlebot.
+
+Pas de fichier llms.txt : Google ne s'en sert pas, et ce n'est pas une condition pour être cité.
