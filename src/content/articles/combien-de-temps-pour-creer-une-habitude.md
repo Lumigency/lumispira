@@ -87,7 +87,7 @@ Un jour manqué n'efface rien. La seule règle : **ne pas rater deux fois de sui
 
 Quand l'habitude vous paraît automatique, et seulement à ce moment-là, augmentez un peu la durée ou l'intensité.
 
-Si le stress vous pousse à chercher des solutions express, lisez aussi notre analyse de [l'ashwagandha](/sante/ashwagandha-avis-science/) : une bonne habitude fait souvent mieux qu'un complément.
+Si le stress vous pousse à chercher des solutions express, gardez en tête qu'une bonne habitude fait souvent mieux qu'un complément.
 
 ![Un agenda ouvert pour suivre ses habitudes](https://images.unsplash.com/photo-1569360368368-7d00bbdebe33 "Prophsee Journals|prophsee")
 

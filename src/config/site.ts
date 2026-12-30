@@ -38,7 +38,7 @@ export const AUTHORS = {
     kind: 'person',
     initials: 'T',
     photo: '/team/tiphaine.jpg',
-    bio: "Entrepreneuse depuis toujours, Tiphaine a passé des années dans les coulisses des marques de cosmétiques et de compléments alimentaires. Elle sait comment on vend un produit, et c'est exactement pour ça qu'elle a créé Lumispira : pour séparer ce qui marche de ce qui se vend bien. Elle définit la ligne éditoriale et veille au respect de la méthode.",
+    bio: "Passionnée de bien-être, Tiphaine n'est ni médecin ni chimiste. Ce qu'elle aime, c'est lire les études, éplucher les étiquettes et rassembler ce que disent les sources sérieuses, pour vous éviter d'y passer vos soirées. Elle a créé Lumispira pour faire le tri entre ce qui marche et ce qui se vend bien. Elle définit la ligne éditoriale et veille au respect de la méthode.",
   },
   marie: {
     slug: 'marie-dedeban',
@@ -152,7 +152,10 @@ export const CATEGORIES = {
 } as const;
 
 export type CategoryKey = keyof typeof CATEGORIES;
-export const CATEGORY_KEYS = Object.keys(CATEGORIES) as CategoryKey[];
+// Rubriques masquées au lancement (pages, menus et liens retirés). Les articles sont rangés dans archives/<rubrique>/.
+// Pour en rouvrir une : la retirer de cette liste et remettre ses fichiers dans src/content/articles/.
+export const HIDDEN_CATEGORIES: CategoryKey[] = ['sante'];
+export const CATEGORY_KEYS = (Object.keys(CATEGORIES) as CategoryKey[]).filter((k) => !HIDDEN_CATEGORIES.includes(k));
 
 // L'indice de preuve : la signature éditoriale du média.
 export const EVIDENCE = {

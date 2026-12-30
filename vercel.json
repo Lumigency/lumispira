@@ -5,8 +5,13 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/sante/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
       "source": "/protocoles/",
-      "destination": "/sante/",
+      "destination": "/",
       "permanent": true
     },
     {

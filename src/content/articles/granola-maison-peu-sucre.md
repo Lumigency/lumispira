@@ -69,7 +69,7 @@ La première raison, c'est le **sucrez**. Cette recette apporte environ **5 g de
 
 La deuxième raison, ce sont les **fibres d'avoine**. Les flocons d'avoine contiennent des bêta-glucanes, des fibres dont l'effet sur le cholestérol sanguin est l'une des rares allégations santé validées par l'EFSA, à partir de **3 g de bêta-glucanes par jour**. Une portion de ce granola en apporte environ 1 g : ce n'est pas suffisant à elle seule, mais c'est une vraie contribution, d'où notre indice **Prouvé** sur l'effet des bêta-glucanes.
 
-Bonus : les amandes et les graines de courge comptent parmi les aliments les plus riches en [magnésium](/sante/magnesium-quelle-forme-choisir/).
+Bonus : les amandes et les graines de courge comptent parmi les aliments les plus riches en magnésium.
 
 La troisième raison, c'est le **prix** : acheter flocons et graines en vrac revient généralement bien moins cher qu'un granola premium.
 
