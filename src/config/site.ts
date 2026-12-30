@@ -109,6 +109,16 @@ export const CATEGORIES = {
     description:
       "Huiles végétales, soins bio, cosmétiques maison : ce que les ingrédients naturels font vraiment pour la peau et les cheveux, et des recettes DIY sûres.",
   },
+  cheveux: {
+    slug: 'cheveux',
+    name: 'Cheveux au naturel',
+    short: 'Cheveux',
+    color: 'var(--herb)',
+    soft: 'var(--herb-soft)',
+    title: 'Cheveux au naturel : huiles, shampoings et soins passés au tamis',
+    description:
+      "Bain d'huile, shampoing solide, rinçages, fréquence de lavage : ce que les soins naturels font vraiment pour vos cheveux et votre cuir chevelu.",
+  },
   'developpement-personnel': {
     slug: 'developpement-personnel',
     name: 'Développement personnel',

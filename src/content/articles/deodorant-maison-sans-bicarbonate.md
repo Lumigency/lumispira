@@ -86,7 +86,7 @@ En été, l'huile de coco peut devenir liquide au-dessus de 24 °C environ. Gard
 - **Appliquer juste après le rasage** : laissez la peau au repos quelques heures.
 - **Utiliser du matériel non désinfecté** : un simple passage à l'alcool suffit.
 
-La même prudence vaut pour les autres soins maison très en vogue, comme le [rinçage au vinaigre de cidre](/beaute-naturelle/vinaigre-de-cidre-cheveux/) : toujours dilué, jamais pur sur la peau.
+La même prudence vaut pour les autres soins maison très en vogue, comme le [rinçage au vinaigre de cidre](/cheveux/vinaigre-de-cidre-cheveux/) : toujours dilué, jamais pur sur la peau.
 
 ## Et si ça ne vous suffit pas ?
 

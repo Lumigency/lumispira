@@ -81,7 +81,7 @@ Le vinaigre **assainit** et limite certaines bactéries, mais il n'est pas un d�
 1. **Jamais avec l'eau de Javel** : le mélange dégage un gaz toxique. On vous explique tout dans notre article sur [le mélange javel et vinaigre](/maison-naturelle/melanger-javel-et-vinaigre-danger/).
 2. **Inutile avec le bicarbonate** : les deux se neutralisent, comme on l'a montré dans [vinaigre blanc et bicarbonate](/maison-naturelle/vinaigre-blanc-et-bicarbonate/).
 
-Le vinaigre a aussi sa place dans la salle de bain côté beauté, en [rinçage pour les cheveux](/beaute-naturelle/vinaigre-de-cidre-cheveux/), mais avec un vinaigre de cidre et toujours très dilué.
+Le vinaigre a aussi sa place dans la salle de bain côté beauté, en [rinçage pour les cheveux](/cheveux/vinaigre-de-cidre-cheveux/), mais avec un vinaigre de cidre et toujours très dilué.
 
 ![De l'eau qui jaillit d'un pommeau de douche sur un mur carrelé](https://images.unsplash.com/photo-1685949546169-0d6e2505acae "Igal Ness|igalness")
 

@@ -1,7 +1,7 @@
 ---
 // Illustrations botaniques maison : formes douces, trait prune arrondi.
 // Toutes originales, en SVG, sans dépendance. name = la scène à dessiner.
-interface Props { name: 'hero' | 'sante' | 'peau-acne' | 'beaute-naturelle' | 'fait-maison' | 'recettes-grand-mere' | 'maison-naturelle' | 'developpement-personnel' | 'bons-plans' | 'yoga' | 'livres' | 'corps' | 'inspirations' | 'newsletter' | 'sprig'; class?: string }
+interface Props { name: 'hero' | 'sante' | 'peau-acne' | 'beaute-naturelle' | 'cheveux' | 'fait-maison' | 'recettes-grand-mere' | 'maison-naturelle' | 'developpement-personnel' | 'bons-plans' | 'yoga' | 'livres' | 'corps' | 'inspirations' | 'newsletter' | 'sprig'; class?: string }
 const { name, class: cls } = Astro.props;
 const ink = 'var(--ink)';
 const s = { stroke: ink, 'stroke-width': 3, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' };
@@ -53,6 +53,23 @@ const s = { stroke: ink, 'stroke-width': 3, 'stroke-linecap': 'round', 'stroke-l
     <circle cx="118" cy="88" r="2.5" fill="var(--rose)" />
     <path d="M150 54v12M144 60h12M42 140v10M37 145h10" {...s} stroke-width="2.5" />
     <path d="M134 160c10-12 24-14 32-6-10 10-24 12-32 6z" fill="var(--herb)" {...s} />
+  </svg>
+)}
+{name === 'cheveux' && (
+  <svg class={cls} viewBox="0 0 200 200" aria-hidden="true" fill="none">
+    <circle cx="100" cy="104" r="78" fill="var(--herb-soft)" />
+    {/* flacon d'huile à pipette */}
+    <path d="M62 92h40v62c0 7-6 12-12 12H74c-7 0-12-5-12-12z" fill="var(--apricot)" {...s} />
+    <path d="M70 92V80h24v12" fill="var(--card)" {...s} />
+    <path d="M74 80V64c0-6 16-6 16 0v16" fill="var(--plum)" {...s} />
+    <path d="M70 120h24" {...s} stroke-width="2.5" />
+    <path d="M82 46c-4 6-4 10 0 12 4-2 4-6 0-12z" fill="var(--pollen)" {...s} stroke-width="2.5" />
+    {/* peigne */}
+    <path d="M112 150l42-42c4-4 10-4 14 0s4 10 0 14l-42 42z" fill="var(--card)" {...s} />
+    <path d="M122 140l-10-10M130 132l-10-10M138 124l-10-10M146 116l-10-10M154 108l-10-10" {...s} stroke-width="2.5" />
+    {/* mèche */}
+    <path d="M122 50c18 6 26 22 18 40M134 44c18 10 22 26 14 42" {...s} stroke="var(--plum)" />
+    <path d="M44 132v10M39 137h10" {...s} stroke-width="2.5" />
   </svg>
 )}
 {name === 'recettes-grand-mere' && (
