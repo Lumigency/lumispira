@@ -109,16 +109,6 @@ export const CATEGORIES = {
     description:
       "Huiles végétales, soins bio, cosmétiques maison : ce que les ingrédients naturels font vraiment pour la peau et les cheveux, et des recettes DIY sûres.",
   },
-  'developpement-personnel': {
-    slug: 'developpement-personnel',
-    name: 'Développement personnel',
-    short: 'Dev perso',
-    color: 'var(--lilac-deep)',
-    soft: 'var(--lilac-soft)',
-    title: 'Développement personnel : habitudes et méthodes prouvées',
-    description:
-      "Habitudes, motivation, stress, routines : le développement personnel sans gourou, avec ce que la psychologie a vraiment démontré.",
-  },
   'peau-acne': {
     slug: 'peau-acne',
     name: 'Peau & acné',
@@ -128,6 +118,16 @@ export const CATEGORIES = {
     title: 'Acné et problèmes de peau : ce qui marche vraiment',
     description:
       "Acné, boutons, rougeurs, eczéma : causes, idées reçues, routines et traitements, avec ce que disent les études et les dermatologues.",
+  },
+  'developpement-personnel': {
+    slug: 'developpement-personnel',
+    name: 'Développement personnel',
+    short: 'Dev perso',
+    color: 'var(--lilac-deep)',
+    soft: 'var(--lilac-soft)',
+    title: 'Développement personnel : habitudes et méthodes prouvées',
+    description:
+      "Habitudes, motivation, stress, routines : le développement personnel sans gourou, avec ce que la psychologie a vraiment démontré.",
   },
   sante: {
     slug: 'sante',
