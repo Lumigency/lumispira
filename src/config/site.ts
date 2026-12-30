@@ -107,7 +107,7 @@ export const CATEGORIES = {
     soft: 'var(--apricot-soft)',
     title: 'Beauté naturelle : ingrédients et cosmétiques maison',
     description:
-      "Huiles végétales, soins bio, cosmétiques maison : ce que les ingrédients naturels font vraiment pour la peau et les cheveux, et des recettes DIY sûres.",
+      "Huiles végétales, soins bio, cosmétiques maison : ce que les ingrédients naturels font vraiment pour le visage et le corps, et des recettes DIY sûres.",
   },
   cheveux: {
     slug: 'cheveux',

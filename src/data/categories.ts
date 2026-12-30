@@ -80,10 +80,10 @@ export const CATEGORY_CONTENT: Record<CategoryKey, CategoryContent> = {
   },
   'beaute-naturelle': {
     h1: 'Beauté naturelle : les ingrédients au banc d’essai',
-    lede: "Huiles végétales, actifs naturels, routines de soin : ce qu'ils font vraiment pour votre peau et vos cheveux, et ce qui relève du marketing.",
+    lede: "Huiles végétales, actifs naturels, routines de soin : ce qu'ils font vraiment pour votre visage et votre corps, et ce qui relève du marketing.",
     intro: `
 <h2>La beauté naturelle mérite mieux que des promesses</h2>
-<p>Huile de ricin pour les cils, bakuchiol à la place du rétinol, vinaigre de cidre pour les cheveux : la beauté naturelle regorge de conseils qui se transmettent d'un réseau social à l'autre sans que personne ne vérifie. Certains sont excellents. D'autres ne font rien. Quelques-uns irritent la peau.</p>
+<p>Huile de ricin pour les cils, bakuchiol à la place du rétinol, déodorant maison : la beauté naturelle regorge de conseils qui se transmettent d'un réseau social à l'autre sans que personne ne vérifie. Certains sont excellents. D'autres ne font rien. Quelques-uns irritent la peau.</p>
 <p>On applique ici la même exigence qu'en santé : ce que dit la recherche en dermatologie et en cosmétologie, ce que dit l'usage traditionnel, les risques (allergies, photosensibilité, irritation), puis un verdict. Et parce que la beauté se vit aussi, on vous dit comment utiliser un ingrédient pour en tirer le meilleur, avec des gestes précis.</p>
 <h2>Nos sujets de prédilection</h2>
 <p>Les huiles végétales et leurs vrais usages, les actifs naturels qui ont des études derrière eux, la lecture des listes d'ingrédients (INCI), les cosmétiques bio et leurs labels, et les routines simples pour les peaux sensibles.</p>
