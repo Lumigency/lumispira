@@ -9,7 +9,7 @@ evidence:
   claim: "Un bain d'huile de coco avant le shampoing limite l'abîmement des cheveux"
   level: 3
 topics: ["Cheveux", "Huiles végétales"]
-tiphNote: "C'est mon rituel de la semaine : un bain d'huile, puis un shampoing seulement quand les cheveux en ont vraiment besoin. Commencez avec très peu d'huile, sur les longueurs et les pointes. Vous pourrez toujours en remettre la semaine suivante, alors qu'une tête trop huilée demande deux shampoings."
+tiphNote: "J'ai tout fait subir à mes cheveux : blonde décolorée, mèches, couleurs, lissage brésilien, lissage coréen. Aujourd'hui ils sont soyeux, mais je les ai récupérés en plusieurs années, pas d'un coup, avec un bain d'huile chaque semaine. Et au lavage, je ne lésine pas : deux ou trois shampoings, jusqu'à ce que ça mousse bien."
 cover:
   id: "1792071569385-5d38c88dadcd"
   alt: "Un flacon d'huile en verre brun à pipette posé sur du bois"
@@ -79,15 +79,15 @@ Pour l'argan, le jojoba et l'olive, aucune étude ne compare sérieusement leur 
 1. **Sur cheveux secs**, versez une cuillère à café d'huile dans le creux de la main (deux pour des cheveux longs et épais). Pour l'huile de coco, faites-la fondre entre vos paumes.
 2. **Appliquez sur les longueurs et les pointes**, mèche par mèche. Évitez les racines si votre cuir chevelu graisse vite.
 3. **Laissez poser** de 30 minutes à une nuit, cheveux attachés. Une serviette sur l'oreiller évite les taches.
-4. **Lavez** avec votre shampoing habituel, en le faisant mousser d'abord sur le cuir chevelu. Si les cheveux restent gras, un second shampoing léger suffit.
+4. **Lavez** avec votre shampoing habituel, en le faisant mousser sur le cuir chevelu. Après un bain d'huile, comptez deux, voire trois shampoings : le premier mousse à peine, c'est le signe qu'il reste de l'huile. Arrêtez quand la mousse est franche.
 
-Une fois par semaine convient à la plupart des cheveux. Plus souvent, vous risquez surtout d'avoir besoin de shampoings plus fréquents pour retirer l'huile.
+Une fois par semaine convient à la plupart des cheveux. Sur des cheveux très abîmés, décolorés ou lissés, c'est la régularité qui compte : les résultats se voient en mois, pas en une séance.
 
 ![Une femme de dos aux longs cheveux bruns](https://images.unsplash.com/photo-1596911647169-7085321c81b8 "Thalia Ruiz|thalia_s_ruiz")
 
 ## Les erreurs qui gâchent le soin
 
-- **Trop d'huile.** Le soin ne marche pas mieux, et il faut deux ou trois shampoings pour s'en débarrasser.
+- **Trop d'huile.** Le soin ne marche pas mieux, et même trois shampoings peinent à s'en débarrasser.
 - **L'huile sur un cuir chevelu gras ou à tendance acnéique.** Elle peut boucher les pores du front et de la nuque. Gardez-la pour les longueurs.
 - **Les huiles essentielles ajoutées « pour la pousse ».** Elles peuvent irriter le cuir chevelu et ne s'utilisent jamais pures.
 - **Compter sur l'huile contre une chute de cheveux.** Une chute importante ou soudaine a souvent une cause médicale, et c'est l'affaire d'un médecin.
